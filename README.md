@@ -44,7 +44,7 @@ bash reproduce.sh
 
 ## AI 与形式化验证
 
-开发环境使用 ChatGPT 桌面端的 OpenAI Codex 辅助查阅资料、编写脚本和整理论文。测量、统计、绘图与形式化验证由随包源码在本地执行，脚本运行期间的模型调用数为 0。实验配置和随机种子记在对应的 `design.json` 中。
+项目开发过程中，选题和优化思路自主完成。使用 OpenAI Codex 实现和核对实验脚本、执行测试。测量、统计、绘图与形式化验证由随包源码在本地执行，脚本运行期间的模型调用数为 0。实验配置和随机种子记在对应的 `design.json` 中。
 
 形式化验证使用锁定的 Python 包 `z3-solver==4.15.4.0`，求解器运行时为 4.15.4。一键入口自动执行补边几何、提前过滤条件和 AVX2 舍入的反例查询，预期结果为 `unsat`。 [补边模型及结果](src/verify.py) · [反例查询结果](evidence/pipeline/formal.json) · [过滤与舍入实现](src/checks.py) · [过滤与舍入结果](evidence/main/formal.json)
 
