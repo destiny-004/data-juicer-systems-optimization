@@ -1,0 +1,36 @@
+{
+  "variant": {
+    "name": "FT",
+    "schedule": "pipe-contiguous",
+    "slots": [
+      6,
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "early": true,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None"
+  },
+  "manifest": "/home/zhengyy/.cache/dj-course/extended/manifests/W2.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "source_frames",
+    "le",
+    48
+  ],
+  "wait4_audit": false
+}

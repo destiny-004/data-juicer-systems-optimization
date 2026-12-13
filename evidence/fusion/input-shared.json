@@ -1,0 +1,452 @@
+{
+  "scenario": "shared",
+  "assets": {
+    "short-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/000-bunny.mp4",
+      "sha256": "e407f0f486faa283d2b8de7948edfa49785a706c89308cf86787e307968d18de",
+      "bytes": 134370,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "short"
+    },
+    "short-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/001-sintel.mp4",
+      "sha256": "1eb7136f5558386ba320085e07422b4c02611962c58f7efc0f33aaf9f831814e",
+      "bytes": 170056,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "short"
+    },
+    "short-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/002-bunny.mp4",
+      "sha256": "8a2cde8409751f8946fbc517cd729700c85e5eb4a27089544960ad192d3046ad",
+      "bytes": 468937,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "short"
+    },
+    "short-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/003-sintel.mp4",
+      "sha256": "7ad96bcd82d695250fc1125712996ce28a7591cf31d223f43dd6f1f4f48f3f39",
+      "bytes": 175426,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "short"
+    },
+    "main-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/000-bunny.mp4",
+      "sha256": "2feeb29cea8c14666ce5e075c70650704d3febe7cb72bb315dc5ae018bb407d8",
+      "bytes": 1011762,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "main"
+    },
+    "main-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/001-sintel.mp4",
+      "sha256": "e247c9bbe3e6ff7670170f4f013d6b595de0d695b09dde71d3f9f256296b8160",
+      "bytes": 649178,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "main"
+    },
+    "main-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/002-bunny.mp4",
+      "sha256": "56c8e4f8f3f55bbc9a642afd127644b3487d9b17bd093600ddea6bd18833081e",
+      "bytes": 904165,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "main"
+    },
+    "main-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/003-sintel.mp4",
+      "sha256": "cceb7ef6691857d1b560dc2e4751e45b363704a6e04feb7d0ea6f946f80350f4",
+      "bytes": 702637,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "main"
+    },
+    "large-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/000-bunny.mp4",
+      "sha256": "ddf54d8469ee942d97d1df75b0b1862005c5666e2049fc01c4a86cf67b19344d",
+      "bytes": 3083304,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "large"
+    },
+    "large-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/001-sintel.mp4",
+      "sha256": "128f14cdceaaf6f3594605d6a65120e9c87971799dd428be24c82818533288f7",
+      "bytes": 2074049,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "large"
+    },
+    "large-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/002-bunny.mp4",
+      "sha256": "3e62cd91e7ef4178c5c962f0a3d2e975b57d6f0db1e6fdd64ed0532bc9ad4f93",
+      "bytes": 2192398,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "large"
+    },
+    "large-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/003-sintel.mp4",
+      "sha256": "c974b1d88617f48cd51890064f405b6a5ac5e6cb09f6746794396cfb6bf0ebc1",
+      "bytes": 1492341,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "large"
+    }
+  },
+  "rows": [
+    {
+      "id": "short-000-bunny-ref0",
+      "videos": [
+        "short-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-000-bunny-ref1",
+      "videos": [
+        "short-000-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "short-000-bunny-ref2",
+      "videos": [
+        "short-000-bunny"
+      ],
+      "text": "854×480, 48 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "short-001-sintel-ref0",
+      "videos": [
+        "short-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "short-001-sintel-ref1",
+      "videos": [
+        "short-001-sintel"
+      ],
+      "text": "Sintel, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "short-001-sintel-ref2",
+      "videos": [
+        "short-001-sintel"
+      ],
+      "text": "854×480, 48 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "short-002-bunny-ref0",
+      "videos": [
+        "short-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-002-bunny-ref1",
+      "videos": [
+        "short-002-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "short-002-bunny-ref2",
+      "videos": [
+        "short-002-bunny"
+      ],
+      "text": "854×480, 48 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "short-003-sintel-ref0",
+      "videos": [
+        "short-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "short-003-sintel-ref1",
+      "videos": [
+        "short-003-sintel"
+      ],
+      "text": "Sintel, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "short-003-sintel-ref2",
+      "videos": [
+        "short-003-sintel"
+      ],
+      "text": "854×480, 48 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "main-000-bunny-ref0",
+      "videos": [
+        "main-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-000-bunny-ref1",
+      "videos": [
+        "main-000-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "main-000-bunny-ref2",
+      "videos": [
+        "main-000-bunny"
+      ],
+      "text": "1280×720, 96 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "main-001-sintel-ref0",
+      "videos": [
+        "main-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-001-sintel-ref1",
+      "videos": [
+        "main-001-sintel"
+      ],
+      "text": "Sintel, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "main-001-sintel-ref2",
+      "videos": [
+        "main-001-sintel"
+      ],
+      "text": "1282×720, 96 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "main-002-bunny-ref0",
+      "videos": [
+        "main-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-002-bunny-ref1",
+      "videos": [
+        "main-002-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "main-002-bunny-ref2",
+      "videos": [
+        "main-002-bunny"
+      ],
+      "text": "1280×720, 96 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "main-003-sintel-ref0",
+      "videos": [
+        "main-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-003-sintel-ref1",
+      "videos": [
+        "main-003-sintel"
+      ],
+      "text": "Sintel, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "main-003-sintel-ref2",
+      "videos": [
+        "main-003-sintel"
+      ],
+      "text": "1282×720, 96 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "large-000-bunny-ref0",
+      "videos": [
+        "large-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "large-000-bunny-ref1",
+      "videos": [
+        "large-000-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "large-000-bunny-ref2",
+      "videos": [
+        "large-000-bunny"
+      ],
+      "text": "1920×1080, 144 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "large-001-sintel-ref0",
+      "videos": [
+        "large-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-001-sintel-ref1",
+      "videos": [
+        "large-001-sintel"
+      ],
+      "text": "Sintel, excerpt at 2 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "large-001-sintel-ref2",
+      "videos": [
+        "large-001-sintel"
+      ],
+      "text": "1922×1080, 144 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "large-002-bunny-ref0",
+      "videos": [
+        "large-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "large-002-bunny-ref1",
+      "videos": [
+        "large-002-bunny"
+      ],
+      "text": "Big Buck Bunny, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "large-002-bunny-ref2",
+      "videos": [
+        "large-002-bunny"
+      ],
+      "text": "1920×1080, 144 frames",
+      "text_view": "geometry"
+    },
+    {
+      "id": "large-003-sintel-ref0",
+      "videos": [
+        "large-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-003-sintel-ref1",
+      "videos": [
+        "large-003-sintel"
+      ],
+      "text": "Sintel, excerpt at 5 s",
+      "text_view": "source_segment"
+    },
+    {
+      "id": "large-003-sintel-ref2",
+      "videos": [
+        "large-003-sintel"
+      ],
+      "text": "1922×1080, 144 frames",
+      "text_view": "geometry"
+    }
+  ],
+  "annotation_design": "controlled metadata views derived from public movie clips"
+}

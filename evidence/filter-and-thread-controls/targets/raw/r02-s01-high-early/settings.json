@@ -1,0 +1,37 @@
+{
+  "variant": {
+    "name": "early",
+    "schedule": "pipe-fifo",
+    "slots": [
+      6,
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "early": true,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None",
+    "native_filter": false
+  },
+  "manifest": "/mnt/c/Users/sbl/Documents/ChatGPT/mywork/data-juicer-study/final/evidence/target-controls/targets/high-r02.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "source_selection_flag",
+    "eq",
+    1
+  ],
+  "wait4_audit": false
+}

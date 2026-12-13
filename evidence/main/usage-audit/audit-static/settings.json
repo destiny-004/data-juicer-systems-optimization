@@ -1,0 +1,32 @@
+{
+  "variant": {
+    "name": "audit-static",
+    "schedule": "pipe-contiguous",
+    "slots": [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "early": false,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None"
+  },
+  "manifest": "/home/zhengyy/.cache/dj-course/extended/manifests/W2-audit.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": null,
+  "wait4_audit": true
+}

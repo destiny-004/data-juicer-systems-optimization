@@ -1,0 +1,84 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 322164.946450576,
+  "mapping_start": 322164.963560839,
+  "mapping_end": 322171.349289195,
+  "end": 322171.350109243,
+  "seconds": 6.403658666997217,
+  "phases": {
+    "metadata": 0.0019448020029813051,
+    "planning": 0.01516546099446714,
+    "mapping": 6.385728355962783,
+    "join_export": 0.0008200480369850993
+  },
+  "self_usage": {
+    "utime": 0.118377,
+    "stime": 0.210365,
+    "nvcsw": 440,
+    "nivcsw": 66,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17139
+  },
+  "child_usage": {
+    "utime": 28.113457,
+    "stime": 6.549455,
+    "nvcsw": 67242,
+    "nivcsw": 29179,
+    "inblock": 352688,
+    "oublock": 310584,
+    "majflt": 3213,
+    "minflt": 1817728
+  },
+  "label": "W1-r04-s04-cli-area",
+  "cpu_s": 34.991654,
+  "avg_cpu_fraction": 0.6830402707974161,
+  "longest_worker_s": 4.7620994201279245,
+  "worker_s": {
+    "1590556": 4.7620994201279245,
+    "1590562": 4.667470964894164,
+    "1590560": 4.295146381948143,
+    "1590558": 4.114931986783631
+  },
+  "worker_ends": {
+    "1590556": 322170.27332415,
+    "1590562": 322170.120465282,
+    "1590560": 322169.598663924,
+    "1590558": 322169.405673362
+  },
+  "drain_tail_s": 0.8676507879863493,
+  "lease_wait_s": 0.0,
+  "bytes_written": 158521713,
+  "cli_calls": 144,
+  "voluntarily_switched": 60335,
+  "involuntarily_switched": 28713,
+  "video_stages_s": {},
+  "child_wall_s": 6.468463242985308
+}

@@ -1,0 +1,84 @@
+{
+  "case": "W2-shuffled",
+  "samples_in": 192,
+  "samples_out": 192,
+  "jobs": 192,
+  "schedule": "lpt",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 321863.27885099,
+  "mapping_start": 321863.311777,
+  "mapping_end": 321871.685042185,
+  "end": 321871.686090326,
+  "seconds": 8.407239335996564,
+  "phases": {
+    "metadata": 0.002215866988990456,
+    "planning": 0.03071014303714037,
+    "mapping": 8.37326518498594,
+    "join_export": 0.001048140984494239
+  },
+  "self_usage": {
+    "utime": 0.144667,
+    "stime": 0.188748,
+    "nvcsw": 631,
+    "nivcsw": 62,
+    "inblock": 0,
+    "oublock": 104,
+    "majflt": 0,
+    "minflt": 21562
+  },
+  "child_usage": {
+    "utime": 40.270863,
+    "stime": 7.206163,
+    "nvcsw": 100667,
+    "nivcsw": 44760,
+    "inblock": 453456,
+    "oublock": 482680,
+    "majflt": 4131,
+    "minflt": 1935845
+  },
+  "label": "W2-shuffled-r01-s02-lpt",
+  "cpu_s": 47.810441,
+  "avg_cpu_fraction": 0.7108522650725263,
+  "longest_worker_s": 6.378538486023899,
+  "worker_s": {
+    "1515574": 6.337238203850575,
+    "1515569": 6.3552956015919335,
+    "1515573": 6.234365532232914,
+    "1515571": 6.378538486023899
+  },
+  "worker_ends": {
+    "1515574": 321869.981138616,
+    "1515569": 321869.969060444,
+    "1515573": 321869.872616339,
+    "1515571": 321869.999115297
+  },
+  "drain_tail_s": 0.12649895797949284,
+  "lease_wait_s": 0.0,
+  "bytes_written": 246447559,
+  "cli_calls": 192,
+  "voluntarily_switched": 90946,
+  "involuntarily_switched": 43998,
+  "video_stages_s": {},
+  "child_wall_s": 8.459904323972296
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "/home/zhengyy/.cache/dj-course/venv/bin/python",
+    "/mnt/c/Users/sbl/Documents/ChatGPT/mywork/data-juicer-study/pipeline.py",
+    "--input",
+    "/home/zhengyy/.cache/dj-course/inputs/main/manifest.json",
+    "--output",
+    "/home/zhengyy/.cache/dj-course/runs/evidence-1796711972271190519/raw/main-r04-s06-AB",
+    "--variant",
+    "AB",
+    "--workers",
+    "2",
+    "--cpus",
+    "0,2,4,6,8,10,12,14"
+  ],
+  "env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "HF_HUB_OFFLINE": "1",
+    "HF_DATASETS_OFFLINE": "1",
+    "CUDA_VISIBLE_DEVICES": ""
+  },
+  "label": "main-r04-s06-AB"
+}

@@ -1,0 +1,61 @@
+{
+  "case": "W6",
+  "samples_in": 512,
+  "samples_out": 384,
+  "jobs": 512,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "after",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 369691.847801983,
+  "mapping_start": 369691.867658853,
+  "mapping_end": 369711.523125817,
+  "end": 369711.525277747,
+  "seconds": 19.677475764008705,
+  "filter_s": 9.18496516533196e-05,
+  "phases": {
+    "metadata": 0.0034860100131481886,
+    "planning": 0.016370859986636788,
+    "mapping": 19.6554669640027,
+    "join_export": 0.0021519300062209368
+  },
+  "self_usage": {
+    "utime": 0.11781599999999999,
+    "stime": 0.12014699999999999,
+    "nvcsw": 553,
+    "nivcsw": 146,
+    "inblock": 0,
+    "oublock": 432,
+    "majflt": 0,
+    "minflt": 8801
+  },
+  "child_usage": {
+    "utime": 106.039073,
+    "stime": 17.913017,
+    "nvcsw": 255951,
+    "nivcsw": 107419,
+    "inblock": 1007680,
+    "oublock": 1340976,
+    "majflt": 9184,
+    "minflt": 4855649
+  }
+}

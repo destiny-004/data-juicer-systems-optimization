@@ -1,0 +1,37 @@
+{
+  "variant": {
+    "name": "FQ",
+    "schedule": "pipe-fifo",
+    "slots": [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "early": true,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None",
+    "native_filter": false
+  },
+  "manifest": "/tmp/dj-clean-x3pa72bj/work/workloads/manifests/W5.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "annotation_instances",
+    "ge",
+    12
+  ],
+  "wait4_audit": false
+}

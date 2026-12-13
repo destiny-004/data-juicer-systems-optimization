@@ -1,0 +1,84 @@
+{
+  "case": "W2",
+  "samples_in": 192,
+  "samples_out": 192,
+  "jobs": 192,
+  "schedule": "fifo",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 320903.100177846,
+  "mapping_start": 320903.116742139,
+  "mapping_end": 320910.003353727,
+  "end": 320910.00431959,
+  "seconds": 6.90414174401667,
+  "phases": {
+    "metadata": 0.001669340010266751,
+    "planning": 0.01489495299756527,
+    "mapping": 6.886611588008236,
+    "join_export": 0.0009658630006015301
+  },
+  "self_usage": {
+    "utime": 0.09746099999999999,
+    "stime": 0.09325699999999999,
+    "nvcsw": 1145,
+    "nivcsw": 186,
+    "inblock": 0,
+    "oublock": 104,
+    "majflt": 0,
+    "minflt": 7629
+  },
+  "child_usage": {
+    "utime": 39.596491,
+    "stime": 6.815409,
+    "nvcsw": 96402,
+    "nivcsw": 45706,
+    "inblock": 352688,
+    "oublock": 482672,
+    "majflt": 3217,
+    "minflt": 1814441
+  },
+  "label": "W2-r01-s05-fifo",
+  "cpu_s": 46.602618,
+  "avg_cpu_fraction": 0.8437438665056954,
+  "longest_worker_s": 6.458466809999663,
+  "worker_s": {
+    "1185001": 6.362119626952335,
+    "1185003": 6.458466809999663,
+    "1185005": 6.3956088567501865,
+    "1185007": 6.327885966282338
+  },
+  "worker_ends": {
+    "1185001": 320909.572762875,
+    "1185003": 320909.66921822,
+    "1185005": 320909.605514869,
+    "1185007": 320909.540389244
+  },
+  "drain_tail_s": 0.1288289760123007,
+  "lease_wait_s": 0.0,
+  "bytes_written": 246447559,
+  "cli_calls": 192,
+  "voluntarily_switched": 90708,
+  "involuntarily_switched": 45460,
+  "video_stages_s": {},
+  "child_wall_s": 6.930723118013702
+}

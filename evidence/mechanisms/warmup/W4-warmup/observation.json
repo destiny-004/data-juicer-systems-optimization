@@ -1,0 +1,84 @@
+{
+  "case": "W4",
+  "samples_in": 360,
+  "samples_out": 360,
+  "jobs": 360,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 321534.335869943,
+  "mapping_start": 321534.360960815,
+  "mapping_end": 321544.33456953,
+  "end": 321544.336162273,
+  "seconds": 10.00029232999077,
+  "phases": {
+    "metadata": 0.010126722976565361,
+    "planning": 0.01496414898429066,
+    "mapping": 9.973608714994043,
+    "join_export": 0.0015927430358715355
+  },
+  "self_usage": {
+    "utime": 0.17207499999999998,
+    "stime": 0.187559,
+    "nvcsw": 859,
+    "nivcsw": 67,
+    "inblock": 0,
+    "oublock": 184,
+    "majflt": 0,
+    "minflt": 21893
+  },
+  "child_usage": {
+    "utime": 44.854082,
+    "stime": 10.544314,
+    "nvcsw": 121427,
+    "nivcsw": 37754,
+    "inblock": 602024,
+    "oublock": 634432,
+    "majflt": 5053,
+    "minflt": 2784435
+  },
+  "label": "W4-warmup",
+  "cpu_s": 55.75803,
+  "avg_cpu_fraction": 0.6969550009151014,
+  "longest_worker_s": 7.788588139752392,
+  "worker_s": {
+    "1356690": 7.038078756304458,
+    "1356693": 7.62591627513757,
+    "1356695": 7.577372446947265,
+    "1356692": 7.788588139752392
+  },
+  "worker_ends": {
+    "1356690": 321541.767596017,
+    "1356693": 321542.399013778,
+    "1356695": 321542.35103588,
+    "1356692": 321542.56018292
+  },
+  "drain_tail_s": 0.7925869030295871,
+  "lease_wait_s": 0.0,
+  "bytes_written": 323622575,
+  "cli_calls": 360,
+  "voluntarily_switched": 109633,
+  "involuntarily_switched": 36463,
+  "video_stages_s": {},
+  "child_wall_s": 10.046716513985302
+}

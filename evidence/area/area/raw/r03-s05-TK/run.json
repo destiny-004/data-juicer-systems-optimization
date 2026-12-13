@@ -1,0 +1,61 @@
+{
+  "case": "W2-half",
+  "samples_in": 96,
+  "samples_out": 72,
+  "jobs": 96,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    1,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "area",
+  "filter_order": "after",
+  "reuse": false,
+  "workers": 6,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 370416.851561684,
+  "mapping_start": 370416.866011724,
+  "mapping_end": 370420.767630661,
+  "end": 370420.768164464,
+  "seconds": 3.9166027799947187,
+  "filter_s": 2.8104230295866728e-05,
+  "phases": {
+    "metadata": 0.0007290799985639751,
+    "planning": 0.013720960007049143,
+    "mapping": 3.9016189370304346,
+    "join_export": 0.0005338029586710036
+  },
+  "self_usage": {
+    "utime": 0.040228,
+    "stime": 0.076268,
+    "nvcsw": 136,
+    "nivcsw": 41,
+    "inblock": 0,
+    "oublock": 88,
+    "majflt": 0,
+    "minflt": 7460
+  },
+  "child_usage": {
+    "utime": 18.834498,
+    "stime": 3.151011,
+    "nvcsw": 34441,
+    "nivcsw": 15110,
+    "inblock": 201536,
+    "oublock": 302768,
+    "majflt": 1841,
+    "minflt": 822469
+  }
+}

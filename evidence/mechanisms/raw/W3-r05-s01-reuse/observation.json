@@ -1,0 +1,84 @@
+{
+  "case": "W3",
+  "samples_in": 192,
+  "samples_out": 192,
+  "jobs": 64,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": true,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 321525.040910431,
+  "mapping_start": 321525.06432033,
+  "mapping_end": 321527.575362845,
+  "end": 321527.577834311,
+  "seconds": 2.536923879990354,
+  "phases": {
+    "metadata": 0.0035175319644622505,
+    "planning": 0.01989236701047048,
+    "mapping": 2.5110425149905495,
+    "join_export": 0.0024714660248719156
+  },
+  "self_usage": {
+    "utime": 0.261799,
+    "stime": 0.202971,
+    "nvcsw": 393,
+    "nivcsw": 7,
+    "inblock": 0,
+    "oublock": 240,
+    "majflt": 0,
+    "minflt": 42094
+  },
+  "child_usage": {
+    "utime": 5.213507,
+    "stime": 2.381254,
+    "nvcsw": 11161,
+    "nivcsw": 2624,
+    "inblock": 151152,
+    "oublock": 77136,
+    "majflt": 1377,
+    "minflt": 691926
+  },
+  "label": "W3-r05-s01-reuse",
+  "cpu_s": 8.059531,
+  "avg_cpu_fraction": 0.3971113926381703,
+  "longest_worker_s": 0.89148922188906,
+  "worker_s": {
+    "1353692": 0.8512946869595908,
+    "1353690": 0.835839329927694,
+    "1353693": 0.89148922188906,
+    "1353695": 0.8686738401884213
+  },
+  "worker_ends": {
+    "1353692": 321526.134550014,
+    "1353690": 321526.108210733,
+    "1353693": 321526.415512841,
+    "1353695": 321526.401223564
+  },
+  "drain_tail_s": 0.30730210803449154,
+  "lease_wait_s": 0.0,
+  "bytes_written": 39263709,
+  "cli_calls": 64,
+  "voluntarily_switched": 7545,
+  "involuntarily_switched": 1398,
+  "video_stages_s": {},
+  "child_wall_s": 2.5906114599783905
+}

@@ -1,0 +1,37 @@
+{
+  "variant": {
+    "name": "decode-early",
+    "schedule": "pipe-fifo",
+    "slots": [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "early": true,
+    "cost": "decode",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None",
+    "native_filter": false
+  },
+  "manifest": "/home/zhengyy/.cache/dj-course/extended/manifests/W2-half.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "source_frames",
+    "le",
+    12
+  ],
+  "wait4_audit": false
+}

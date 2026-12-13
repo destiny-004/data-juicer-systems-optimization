@@ -1,0 +1,84 @@
+{
+  "case": "W5",
+  "samples_in": 128,
+  "samples_out": 128,
+  "jobs": 128,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 321447.115167429,
+  "mapping_start": 321447.142198065,
+  "mapping_end": 321450.611338189,
+  "end": 321450.618789801,
+  "seconds": 3.5036223720526323,
+  "phases": {
+    "metadata": 0.0121957550290972,
+    "planning": 0.014834881003480405,
+    "mapping": 3.4691401239833795,
+    "join_export": 0.007451612036675215
+  },
+  "self_usage": {
+    "utime": 0.091864,
+    "stime": 0.20865699999999998,
+    "nvcsw": 410,
+    "nivcsw": 12,
+    "inblock": 0,
+    "oublock": 888,
+    "majflt": 0,
+    "minflt": 18735
+  },
+  "child_usage": {
+    "utime": 8.94898,
+    "stime": 3.688841,
+    "nvcsw": 18929,
+    "nivcsw": 3783,
+    "inblock": 201536,
+    "oublock": 152768,
+    "majflt": 1836,
+    "minflt": 1071641
+  },
+  "label": "W5-r03-s06-base",
+  "cpu_s": 12.938342,
+  "avg_cpu_fraction": 0.46160589762774373,
+  "longest_worker_s": 1.9158283238648437,
+  "worker_s": {
+    "1323924": 1.6265836838865653,
+    "1323926": 1.6235892821568996,
+    "1323928": 1.8015981502248906,
+    "1323929": 1.9158283238648437
+  },
+  "worker_ends": {
+    "1323924": 321449.041776792,
+    "1323926": 321449.048126281,
+    "1323928": 321449.255241275,
+    "1323929": 321449.376883103
+  },
+  "drain_tail_s": 0.33510631101671606,
+  "lease_wait_s": 0.0,
+  "bytes_written": 77776838,
+  "cli_calls": 128,
+  "voluntarily_switched": 14160,
+  "involuntarily_switched": 3546,
+  "video_stages_s": {},
+  "child_wall_s": 3.5590268910164014
+}

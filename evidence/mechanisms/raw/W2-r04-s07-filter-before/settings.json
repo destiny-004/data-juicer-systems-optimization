@@ -1,0 +1,32 @@
+{
+  "output": "/home/zhengyy/.cache/dj-course/extended/runs/evidence-1797011819598941931/W2-r04-s07-filter-before",
+  "input": "/home/zhengyy/.cache/dj-course/extended/manifests/W2.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "workers": 4,
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "resources": "fixed",
+  "schedule": "static",
+  "backend": "cli",
+  "scaler": "bicubic",
+  "predicate": [
+    "source_frames",
+    "le",
+    48
+  ],
+  "pushdown": true,
+  "reuse": false,
+  "native_library": "/home/zhengyy/.cache/dj-course/extended/build/box2.so"
+}

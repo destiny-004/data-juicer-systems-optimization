@@ -1,0 +1,92 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "libav",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "libav",
+  "start": 322146.530072918,
+  "mapping_start": 322146.545223876,
+  "mapping_end": 322152.61172741,
+  "end": 322152.612676215,
+  "seconds": 6.082603297021706,
+  "phases": {
+    "metadata": 0.0016240369877777994,
+    "planning": 0.013526921044103801,
+    "mapping": 6.066503533977084,
+    "join_export": 0.0009488050127401948
+  },
+  "self_usage": {
+    "utime": 0.11470599999999999,
+    "stime": 0.217006,
+    "nvcsw": 507,
+    "nivcsw": 129,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17034
+  },
+  "child_usage": {
+    "utime": 28.328173,
+    "stime": 3.375486,
+    "nvcsw": 51855,
+    "nivcsw": 6755,
+    "inblock": 302304,
+    "oublock": 311584,
+    "majflt": 2754,
+    "minflt": 505622
+  },
+  "label": "W1-r04-s01-libav-area",
+  "cpu_s": 32.035371,
+  "avg_cpu_fraction": 0.6583400526811818,
+  "longest_worker_s": 4.560336198890582,
+  "worker_s": {
+    "1585794": 4.560336198890582,
+    "1585798": 4.066738280176651,
+    "1585800": 4.423929682059679,
+    "1585796": 3.8794214040972292
+  },
+  "worker_ends": {
+    "1585794": 322151.637329593,
+    "1585798": 322150.952336057,
+    "1585800": 322151.484303696,
+    "1585796": 322150.760855159
+  },
+  "drain_tail_s": 0.8764744339860044,
+  "lease_wait_s": 0.0,
+  "bytes_written": 159105229,
+  "cli_calls": 0,
+  "voluntarily_switched": 45193,
+  "involuntarily_switched": 6347,
+  "video_stages_s": {
+    "setup": 0.7835262650041841,
+    "demux": 0.11204810708295554,
+    "decode": 1.5737057228689082,
+    "filter": 2.221683399344329,
+    "encode": 11.681266908417456,
+    "mux": 0.22570379538228735,
+    "finalize": 0.10770869581028819
+  },
+  "child_wall_s": 6.143978579028044
+}

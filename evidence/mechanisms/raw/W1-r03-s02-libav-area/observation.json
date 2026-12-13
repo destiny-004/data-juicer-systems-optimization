@@ -1,0 +1,92 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "libav",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "libav",
+  "start": 322121.621257676,
+  "mapping_start": 322121.636828157,
+  "mapping_end": 322127.546978047,
+  "end": 322127.547839871,
+  "seconds": 5.926582195039373,
+  "phases": {
+    "metadata": 0.0016110960277728736,
+    "planning": 0.013959384988993406,
+    "mapping": 5.910149889998138,
+    "join_export": 0.0008618240244686604
+  },
+  "self_usage": {
+    "utime": 0.12942499999999998,
+    "stime": 0.19755399999999998,
+    "nvcsw": 515,
+    "nivcsw": 15,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17179
+  },
+  "child_usage": {
+    "utime": 27.675139,
+    "stime": 2.885299,
+    "nvcsw": 52045,
+    "nivcsw": 7396,
+    "inblock": 302304,
+    "oublock": 311584,
+    "majflt": 2754,
+    "minflt": 448711
+  },
+  "label": "W1-r03-s02-libav-area",
+  "cpu_s": 30.887417000000003,
+  "avg_cpu_fraction": 0.6514593062138997,
+  "longest_worker_s": 4.383130982809234,
+  "worker_s": {
+    "1579328": 4.383130982809234,
+    "1579332": 3.9156791599816643,
+    "1579333": 4.283836302056443,
+    "1579330": 3.702718022163026
+  },
+  "worker_ends": {
+    "1579328": 322126.548506492,
+    "1579332": 322125.899729047,
+    "1579333": 322126.386252525,
+    "1579330": 322125.672831256
+  },
+  "drain_tail_s": 0.8756752359913662,
+  "lease_wait_s": 0.0,
+  "bytes_written": 159105229,
+  "cli_calls": 0,
+  "voluntarily_switched": 45295,
+  "involuntarily_switched": 6862,
+  "video_stages_s": {
+    "setup": 0.7725495079648681,
+    "demux": 0.10228161088889465,
+    "decode": 1.4596214566845447,
+    "filter": 2.1070732303196564,
+    "encode": 11.343271405959968,
+    "mux": 0.20963152416516095,
+    "finalize": 0.09793252393137664
+  },
+  "child_wall_s": 5.986715373001061
+}

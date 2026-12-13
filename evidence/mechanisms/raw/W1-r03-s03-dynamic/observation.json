@@ -1,0 +1,84 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "dynamic",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 322127.732324097,
+  "mapping_start": 322127.751700353,
+  "mapping_end": 322133.545305174,
+  "end": 322133.54615695,
+  "seconds": 5.813832852989435,
+  "phases": {
+    "metadata": 0.0016656359657645226,
+    "planning": 0.017710620013531297,
+    "mapping": 5.793604821024928,
+    "join_export": 0.000851775985211134
+  },
+  "self_usage": {
+    "utime": 0.07513199999999999,
+    "stime": 0.171105,
+    "nvcsw": 869,
+    "nivcsw": 42,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 9022
+  },
+  "child_usage": {
+    "utime": 28.557296,
+    "stime": 6.086214,
+    "nvcsw": 66425,
+    "nivcsw": 33030,
+    "inblock": 302304,
+    "oublock": 313080,
+    "majflt": 2757,
+    "minflt": 1717209
+  },
+  "label": "W1-r03-s03-dynamic",
+  "cpu_s": 34.889747,
+  "avg_cpu_fraction": 0.7501451254756129,
+  "longest_worker_s": 4.861619295028504,
+  "worker_s": {
+    "1581455": 4.845326895185281,
+    "1581449": 4.851291515864432,
+    "1581443": 4.857799354882445,
+    "1581452": 4.861619295028504
+  },
+  "worker_ends": {
+    "1581455": 322132.768221818,
+    "1581449": 322132.773360987,
+    "1581443": 322132.77890478,
+    "1581452": 322132.783252786
+  },
+  "drain_tail_s": 0.015030967944767326,
+  "lease_wait_s": 0.0,
+  "bytes_written": 159792780,
+  "cli_calls": 144,
+  "voluntarily_switched": 61548,
+  "involuntarily_switched": 32816,
+  "video_stages_s": {},
+  "child_wall_s": 5.874096839979757
+}

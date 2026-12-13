@@ -1,0 +1,92 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "avx2",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "avx2",
+  "start": 322184.871883297,
+  "mapping_start": 322184.888896929,
+  "mapping_end": 322190.894842921,
+  "end": 322190.895648964,
+  "seconds": 6.023765666992404,
+  "phases": {
+    "metadata": 0.0018054469837807119,
+    "planning": 0.015208185010123998,
+    "mapping": 6.005945992015768,
+    "join_export": 0.0008060429827310145
+  },
+  "self_usage": {
+    "utime": 0.11516,
+    "stime": 0.21301699999999998,
+    "nvcsw": 515,
+    "nivcsw": 102,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17134
+  },
+  "child_usage": {
+    "utime": 27.747716,
+    "stime": 3.434123,
+    "nvcsw": 68272,
+    "nivcsw": 8973,
+    "inblock": 302304,
+    "oublock": 311688,
+    "majflt": 2754,
+    "minflt": 491585
+  },
+  "label": "W1-r05-s02-avx2-area",
+  "cpu_s": 31.510016,
+  "avg_cpu_fraction": 0.6538687289219491,
+  "longest_worker_s": 4.507966181670781,
+  "worker_s": {
+    "1595655": 4.507966181670781,
+    "1595659": 3.9496935299248435,
+    "1595661": 4.348637068062089,
+    "1595657": 3.780395318113733
+  },
+  "worker_ends": {
+    "1595655": 322189.737459955,
+    "1595659": 322189.175869069,
+    "1595661": 322189.59763506,
+    "1595657": 322188.999796116
+  },
+  "drain_tail_s": 0.7376638389541768,
+  "lease_wait_s": 0.0,
+  "bytes_written": 159179422,
+  "cli_calls": 0,
+  "voluntarily_switched": 61457,
+  "involuntarily_switched": 8799,
+  "video_stages_s": {
+    "setup": 0.5775540070026182,
+    "demux": 0.10808517097029835,
+    "decode": 1.5933538501849398,
+    "filter": 1.0348079765681177,
+    "encode": 12.796751081536058,
+    "mux": 0.24253001459874213,
+    "finalize": 0.10971625661477447
+  },
+  "child_wall_s": 6.087538050021976
+}

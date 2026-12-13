@@ -1,0 +1,57 @@
+{
+  "scenario": "short",
+  "variant": "B",
+  "workers": 2,
+  "cpu_budget": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "count": 8,
+  "end_to_end_s": 1.9499795459996676,
+  "stages_s": {
+    "scale": 0.9649927649998062,
+    "pad": 0.9804431620004834
+  },
+  "main_rusage": {
+    "utime": 0.07576800000000006,
+    "stime": 0.10745499999999997,
+    "nvcsw": 331,
+    "nivcsw": 3,
+    "inblock": 0,
+    "oublock": 8,
+    "majflt": 0,
+    "minflt": 15769
+  },
+  "child_rusage": {
+    "utime": 3.546644,
+    "stime": 0.941342,
+    "nvcsw": 13066,
+    "nivcsw": 3199,
+    "inblock": 100768,
+    "oublock": 44480,
+    "majflt": 918,
+    "minflt": 235547
+  },
+  "max_main_rss_kib": 550456,
+  "max_child_rss_kib": 545168,
+  "label": "short-r04-s02-B",
+  "process_wall_s": 5.609689861000334,
+  "observed_load_avg": [
+    3.06298828125,
+    3.46435546875,
+    2.015625
+  ],
+  "ffmpeg_calls": 16,
+  "ffmpeg_cpu_s": 4.030715,
+  "ffmpeg_sys_s": 0.584422,
+  "ffmpeg_voluntary_switches": 10371,
+  "ffmpeg_involuntary_switches": 3163,
+  "ffmpeg_write_bytes": 22694519,
+  "intermediate_bytes": 11270150
+}

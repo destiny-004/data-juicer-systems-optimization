@@ -1,0 +1,92 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "avx2",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "avx2",
+  "start": 322071.754938143,
+  "mapping_start": 322071.773975797,
+  "mapping_end": 322077.68457715,
+  "end": 322077.685516151,
+  "seconds": 5.930578008003067,
+  "phases": {
+    "metadata": 0.0017367349937558174,
+    "planning": 0.017300918989349157,
+    "mapping": 5.910601352981757,
+    "join_export": 0.0009390010382048786
+  },
+  "self_usage": {
+    "utime": 0.125194,
+    "stime": 0.207447,
+    "nvcsw": 521,
+    "nivcsw": 35,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 18528
+  },
+  "child_usage": {
+    "utime": 27.577268,
+    "stime": 3.330791,
+    "nvcsw": 68086,
+    "nivcsw": 9688,
+    "inblock": 302304,
+    "oublock": 311688,
+    "majflt": 2754,
+    "minflt": 509593
+  },
+  "label": "W1-r01-s04-avx2-area",
+  "cpu_s": 31.2407,
+  "avg_cpu_fraction": 0.6584665937671248,
+  "longest_worker_s": 4.440013386076316,
+  "worker_s": {
+    "1566821": 4.440013386076316,
+    "1566828": 3.918871936679352,
+    "1566830": 4.3180302458349615,
+    "1566823": 3.705732462927699
+  },
+  "worker_ends": {
+    "1566821": 322076.702103298,
+    "1566828": 322076.035406392,
+    "1566830": 322076.550273465,
+    "1566823": 322075.808656739
+  },
+  "drain_tail_s": 0.8934465589700267,
+  "lease_wait_s": 0.0,
+  "bytes_written": 159179422,
+  "cli_calls": 0,
+  "voluntarily_switched": 61477,
+  "involuntarily_switched": 9098,
+  "video_stages_s": {
+    "setup": 0.5814580551232211,
+    "demux": 0.11037110321922228,
+    "decode": 1.5458522214903496,
+    "filter": 1.0423358717816882,
+    "encode": 12.643425720743835,
+    "mux": 0.2325020830030553,
+    "finalize": 0.11209036421496421
+  },
+  "child_wall_s": 5.993311389000155
+}

@@ -1,0 +1,60 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "avx2",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "avx2",
+  "start": 322184.871883297,
+  "mapping_start": 322184.888896929,
+  "mapping_end": 322190.894842921,
+  "end": 322190.895648964,
+  "seconds": 6.023765666992404,
+  "phases": {
+    "metadata": 0.0018054469837807119,
+    "planning": 0.015208185010123998,
+    "mapping": 6.005945992015768,
+    "join_export": 0.0008060429827310145
+  },
+  "self_usage": {
+    "utime": 0.11516,
+    "stime": 0.21301699999999998,
+    "nvcsw": 515,
+    "nivcsw": 102,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17134
+  },
+  "child_usage": {
+    "utime": 27.747716,
+    "stime": 3.434123,
+    "nvcsw": 68272,
+    "nivcsw": 8973,
+    "inblock": 302304,
+    "oublock": 311688,
+    "majflt": 2754,
+    "minflt": 491585
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "source": "Read-only recheck of the original WSL and its installed benchmark binaries",
+  "distribution": "Ubuntu 22.04.5 LTS",
+  "kernel_release": "6.6.87.2-microsoft-standard-WSL2",
+  "lscpu": [
+    {
+      "field": "Architecture:",
+      "data": "x86_64"
+    },
+    {
+      "field": "CPU(s):",
+      "data": "32"
+    },
+    {
+      "field": "On-line CPU(s) list:",
+      "data": "0-31"
+    },
+    {
+      "field": "Model name:",
+      "data": "AMD Ryzen 9 7950X 16-Core Processor"
+    },
+    {
+      "field": "Thread(s) per core:",
+      "data": "2"
+    },
+    {
+      "field": "Core(s) per socket:",
+      "data": "16"
+    },
+    {
+      "field": "Socket(s):",
+      "data": "1"
+    },
+    {
+      "field": "Hypervisor vendor:",
+      "data": "Microsoft"
+    },
+    {
+      "field": "Virtualization type:",
+      "data": "full"
+    },
+    {
+      "field": "L1d cache:",
+      "data": "512 KiB (16 instances)"
+    },
+    {
+      "field": "L1i cache:",
+      "data": "512 KiB (16 instances)"
+    },
+    {
+      "field": "L2 cache:",
+      "data": "16 MiB (16 instances)"
+    },
+    {
+      "field": "L3 cache:",
+      "data": "32 MiB (1 instance)"
+    },
+    {
+      "field": "NUMA node(s):",
+      "data": "1"
+    },
+    {
+      "field": "NUMA node0 CPU(s):",
+      "data": "0-31"
+    }
+  ],
+  "cpu_topology": "CPU CORE SOCKET ONLINE\n  0    0      0    yes\n  1    0      0    yes\n  2    1      0    yes\n  3    1      0    yes\n  4    2      0    yes\n  5    2      0    yes\n  6    3      0    yes\n  7    3      0    yes\n  8    4      0    yes\n  9    4      0    yes\n 10    5      0    yes\n 11    5      0    yes\n 12    6      0    yes\n 13    6      0    yes\n 14    7      0    yes\n 15    7      0    yes\n 16    8      0    yes\n 17    8      0    yes\n 18    9      0    yes\n 19    9      0    yes\n 20   10      0    yes\n 21   10      0    yes\n 22   11      0    yes\n 23   11      0    yes\n 24   12      0    yes\n 25   12      0    yes\n 26   13      0    yes\n 27   13      0    yes\n 28   14      0    yes\n 29   14      0    yes\n 30   15      0    yes\n 31   15      0    yes",
+  "guest_memory_total_kib": 15906952,
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "packages": {
+    "py-data-juicer": "1.4.4",
+    "datasets": "3.2.0",
+    "av": "13.1.0",
+    "imageio-ffmpeg": "0.6.0",
+    "torch": "2.6.0+cpu",
+    "z3-solver": "4.15.4.0"
+  },
+  "z3_runtime": "4.15.4",
+  "binaries": {
+    "timing": {
+      "ffmpeg": "ffmpeg version 7.0.2-static https://johnvansickle.com/ffmpeg/  Copyright (c) 2000-2024 the FFmpeg developers",
+      "sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+      "x264_sei": "x264 - core 164 r3191 4613ac3"
+    },
+    "profile": {
+      "ffmpeg": "ffmpeg version 7.0.2 Copyright (c) 2000-2024 the FFmpeg developers",
+      "sha256": "7b1455b12939b86d43b15ddff792ddcc4b16d242ebedf29e4bde9b6d7d070dd2",
+      "x264_sei": "x264 - core 164 r3108 31e19f9"
+    }
+  },
+  "perf": "perf version 6.6.114.1.g308063c46f27",
+  "gcc": "11.4.0",
+  "bash": "GNU bash, version 5.1.16(1)-release (x86_64-pc-linux-gnu)",
+  "x264_probe": "First H.264 encoder information SEI from a one-frame output to stdout",
+  "historical_cpu_affinity": {
+    "4": [
+      0,
+      2,
+      4,
+      6
+    ],
+    "8": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "16": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20,
+      22,
+      24,
+      26,
+      28,
+      30
+    ],
+    "most_benchmarks": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ]
+  }
+}

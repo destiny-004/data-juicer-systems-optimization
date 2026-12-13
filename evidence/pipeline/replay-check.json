@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "design": {
+    "seed": 1249,
+    "repeats": 1,
+    "cpu_budget": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "workers": 4,
+    "scenarios": [
+      "short"
+    ],
+    "variants": [
+      "base",
+      "A",
+      "B",
+      "C",
+      "ABC"
+    ],
+    "warmup": "one baseline per scenario"
+  },
+  "decoded_outputs": 40,
+  "lock_file_matches_installed_packages": true
+}

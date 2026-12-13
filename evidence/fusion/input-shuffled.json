@@ -1,0 +1,512 @@
+{
+  "scenario": "shuffled",
+  "assets": {
+    "short-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/000-bunny.mp4",
+      "sha256": "e407f0f486faa283d2b8de7948edfa49785a706c89308cf86787e307968d18de",
+      "bytes": 134370,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "short"
+    },
+    "short-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/001-sintel.mp4",
+      "sha256": "1eb7136f5558386ba320085e07422b4c02611962c58f7efc0f33aaf9f831814e",
+      "bytes": 170056,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "short"
+    },
+    "short-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/002-bunny.mp4",
+      "sha256": "8a2cde8409751f8946fbc517cd729700c85e5eb4a27089544960ad192d3046ad",
+      "bytes": 468937,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "short"
+    },
+    "short-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/003-sintel.mp4",
+      "sha256": "7ad96bcd82d695250fc1125712996ce28a7591cf31d223f43dd6f1f4f48f3f39",
+      "bytes": 175426,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "short"
+    },
+    "short-004-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/004-bunny.mp4",
+      "sha256": "720891c78d520521bab0c23ac1085095acdd2732bc95c20d960d7a1dc1562e30",
+      "bytes": 105837,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 8,
+      "input_case": "short"
+    },
+    "short-005-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/005-sintel.mp4",
+      "sha256": "c3771f0bf134fb41b938035e5fbbd505fbc29a0c44178137ac78d202f7bd1099",
+      "bytes": 121577,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 8,
+      "input_case": "short"
+    },
+    "short-006-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/006-bunny.mp4",
+      "sha256": "78e6dcef22f90fd521cfd49164c039bf268e8ffb3407a50db3f8d3b0eb14fd92",
+      "bytes": 75313,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 11,
+      "input_case": "short"
+    },
+    "short-007-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/short/007-sintel.mp4",
+      "sha256": "a5d7e788ea87233c363abb8c161b17ec7411079268e3daad3b7cb338d28289a8",
+      "bytes": 146277,
+      "frames": 48,
+      "width": 854,
+      "height": 480,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 11,
+      "input_case": "short"
+    },
+    "main-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/000-bunny.mp4",
+      "sha256": "2feeb29cea8c14666ce5e075c70650704d3febe7cb72bb315dc5ae018bb407d8",
+      "bytes": 1011762,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "main"
+    },
+    "main-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/001-sintel.mp4",
+      "sha256": "e247c9bbe3e6ff7670170f4f013d6b595de0d695b09dde71d3f9f256296b8160",
+      "bytes": 649178,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "main"
+    },
+    "main-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/002-bunny.mp4",
+      "sha256": "56c8e4f8f3f55bbc9a642afd127644b3487d9b17bd093600ddea6bd18833081e",
+      "bytes": 904165,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "main"
+    },
+    "main-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/003-sintel.mp4",
+      "sha256": "cceb7ef6691857d1b560dc2e4751e45b363704a6e04feb7d0ea6f946f80350f4",
+      "bytes": 702637,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "main"
+    },
+    "main-004-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/004-bunny.mp4",
+      "sha256": "d463cd70ce34acd66c7fad905e97d5fdfde0002c327085d64f964e243db98226",
+      "bytes": 235159,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 8,
+      "input_case": "main"
+    },
+    "main-005-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/005-sintel.mp4",
+      "sha256": "2a8b6c4ef1dadc19bdf809604d8c3d2977c8c942c7ee2e78a2e651579db29eed",
+      "bytes": 253358,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 8,
+      "input_case": "main"
+    },
+    "main-006-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/006-bunny.mp4",
+      "sha256": "2e4907bbb5505fb833317db7cbb1c9f2de12e544bf4b08f9240738badd01e4aa",
+      "bytes": 542532,
+      "frames": 96,
+      "width": 1280,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 11,
+      "input_case": "main"
+    },
+    "main-007-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/main/007-sintel.mp4",
+      "sha256": "52dbc19b3c69a0f40b6b1982c13c62dfd5af6f01d7730971695d8bc85b9cd5dd",
+      "bytes": 566111,
+      "frames": 96,
+      "width": 1282,
+      "height": 720,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 11,
+      "input_case": "main"
+    },
+    "large-000-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/000-bunny.mp4",
+      "sha256": "ddf54d8469ee942d97d1df75b0b1862005c5666e2049fc01c4a86cf67b19344d",
+      "bytes": 3083304,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 2,
+      "input_case": "large"
+    },
+    "large-001-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/001-sintel.mp4",
+      "sha256": "128f14cdceaaf6f3594605d6a65120e9c87971799dd428be24c82818533288f7",
+      "bytes": 2074049,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 2,
+      "input_case": "large"
+    },
+    "large-002-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/002-bunny.mp4",
+      "sha256": "3e62cd91e7ef4178c5c962f0a3d2e975b57d6f0db1e6fdd64ed0532bc9ad4f93",
+      "bytes": 2192398,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 5,
+      "input_case": "large"
+    },
+    "large-003-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/003-sintel.mp4",
+      "sha256": "c974b1d88617f48cd51890064f405b6a5ac5e6cb09f6746794396cfb6bf0ebc1",
+      "bytes": 1492341,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 5,
+      "input_case": "large"
+    },
+    "large-004-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/004-bunny.mp4",
+      "sha256": "0e08451f6d8169698e57612d91dee9837a84c800dd5cffdb067c837a75fc44a2",
+      "bytes": 1032046,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 8,
+      "input_case": "large"
+    },
+    "large-005-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/005-sintel.mp4",
+      "sha256": "d921f1e91596e6bd5af7ffa662149bca2e516e0b3a85e9f405f80b037c45bb47",
+      "bytes": 1423950,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 8,
+      "input_case": "large"
+    },
+    "large-006-bunny": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/006-bunny.mp4",
+      "sha256": "2bbebc3ff742465ed52bfd11918df77f460dcf4643c99c522a673f48c31cac5b",
+      "bytes": 1665882,
+      "frames": 144,
+      "width": 1920,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "bunny",
+      "start_sec": 11,
+      "input_case": "large"
+    },
+    "large-007-sintel": {
+      "path": "/home/zhengyy/.cache/dj-course/inputs/large/007-sintel.mp4",
+      "sha256": "6d5a44abdb2c2c07c2498a1ea9d427369dc2a72efc55393a9501740009a9faa6",
+      "bytes": 1714323,
+      "frames": 144,
+      "width": 1922,
+      "height": 1080,
+      "fps": "24",
+      "sample_aspect_ratio": "1",
+      "source": "sintel",
+      "start_sec": 11,
+      "input_case": "large"
+    }
+  },
+  "rows": [
+    {
+      "id": "large-002-bunny-ref0",
+      "videos": [
+        "large-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-003-sintel-ref0",
+      "videos": [
+        "short-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-003-sintel-ref0",
+      "videos": [
+        "large-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "short-006-bunny-ref0",
+      "videos": [
+        "short-006-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-001-sintel-ref0",
+      "videos": [
+        "short-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-006-bunny-ref0",
+      "videos": [
+        "large-006-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "large-007-sintel-ref0",
+      "videos": [
+        "large-007-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-001-sintel-ref0",
+      "videos": [
+        "large-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-003-sintel-ref0",
+      "videos": [
+        "main-003-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "short-002-bunny-ref0",
+      "videos": [
+        "short-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-001-sintel-ref0",
+      "videos": [
+        "main-001-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-002-bunny-ref0",
+      "videos": [
+        "main-002-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-000-bunny-ref0",
+      "videos": [
+        "short-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-004-bunny-ref0",
+      "videos": [
+        "short-004-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-007-sintel-ref0",
+      "videos": [
+        "main-007-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-006-bunny-ref0",
+      "videos": [
+        "main-006-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-000-bunny-ref0",
+      "videos": [
+        "main-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "main-005-sintel-ref0",
+      "videos": [
+        "main-005-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "main-004-bunny-ref0",
+      "videos": [
+        "main-004-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "large-004-bunny-ref0",
+      "videos": [
+        "large-004-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    },
+    {
+      "id": "short-005-sintel-ref0",
+      "videos": [
+        "short-005-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-005-sintel-ref0",
+      "videos": [
+        "large-005-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "short-007-sintel-ref0",
+      "videos": [
+        "short-007-sintel"
+      ],
+      "text": "Sintel",
+      "text_view": "title"
+    },
+    {
+      "id": "large-000-bunny-ref0",
+      "videos": [
+        "large-000-bunny"
+      ],
+      "text": "Big Buck Bunny",
+      "text_view": "title"
+    }
+  ],
+  "annotation_design": "controlled metadata views derived from public movie clips"
+}

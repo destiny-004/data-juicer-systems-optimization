@@ -1,0 +1,226 @@
+{
+  "cases": [
+    "W5"
+  ],
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "repeats": 1,
+  "seed": 1228,
+  "factors": {
+    "F": "filter before",
+    "T": [
+      6,
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "Q": "shared FIFO"
+  },
+  "baseline": [
+    [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "pipe-contiguous",
+    "filter after",
+    "one bicubic FFmpeg invocation"
+  ],
+  "modes": {
+    "W5": [
+      {
+        "name": "base",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "Q",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "T",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "TQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "F",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "FQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "FT",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "FTQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "hf-static",
+        "schedule": "static",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      },
+      {
+        "name": "hf-auto",
+        "schedule": "static",
+        "slots": [
+          8,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null,
+        "native_filter": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "case": "W2-audit",
+  "samples_in": 32,
+  "samples_out": 32,
+  "jobs": 32,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 367285.008489415,
+  "mapping_start": 367285.031486235,
+  "mapping_end": 367287.774398732,
+  "end": 367287.774743036,
+  "seconds": 2.766253621026408,
+  "filter_s": 0.0,
+  "phases": {
+    "metadata": 0.0005325099918991327,
+    "planning": 0.022464309993665665,
+    "mapping": 2.742912497022189,
+    "join_export": 0.00034430401865392923
+  },
+  "self_usage": {
+    "utime": 0.091253,
+    "stime": 0.113894,
+    "nvcsw": 273,
+    "nivcsw": 6,
+    "inblock": 0,
+    "oublock": 16,
+    "majflt": 0,
+    "minflt": 15076
+  },
+  "child_usage": {
+    "utime": 8.843648,
+    "stime": 1.632688,
+    "nvcsw": 19769,
+    "nivcsw": 2884,
+    "inblock": 151152,
+    "oublock": 166080,
+    "majflt": 1377,
+    "minflt": 365387
+  }
+}

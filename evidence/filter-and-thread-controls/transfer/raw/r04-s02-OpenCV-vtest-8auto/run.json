@@ -1,0 +1,64 @@
+{
+  "case": "OpenCV-vtest",
+  "samples_in": 49,
+  "samples_out": 49,
+  "jobs": 49,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    0,
+    0,
+    0
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "after",
+  "reuse": false,
+  "workers": 8,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 404589.972656225,
+  "mapping_start": 404589.986987209,
+  "mapping_end": 404591.099826359,
+  "end": 404591.100214301,
+  "seconds": 1.1275580759975128,
+  "filter_s": 3.196025500074029e-05,
+  "integrity_s": 1.1909869499504566e-06,
+  "verify_inputs": false,
+  "dj_monitor": false,
+  "phases": {
+    "metadata": 0.0026489669689908624,
+    "planning": 0.01168201700784266,
+    "mapping": 1.1128391500096768,
+    "join_export": 0.0003879420110024512
+  },
+  "self_usage": {
+    "utime": 0.017214999999999998,
+    "stime": 0.10587099999999999,
+    "nvcsw": 61,
+    "nivcsw": 23,
+    "inblock": 0,
+    "oublock": 56,
+    "majflt": 0,
+    "minflt": 6140
+  },
+  "child_usage": {
+    "utime": 3.8932,
+    "stime": 3.198103,
+    "nvcsw": 33787,
+    "nivcsw": 12621,
+    "inblock": 0,
+    "oublock": 40336,
+    "majflt": 14,
+    "minflt": 933183
+  }
+}

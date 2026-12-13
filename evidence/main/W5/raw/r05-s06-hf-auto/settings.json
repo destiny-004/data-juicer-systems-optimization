@@ -1,0 +1,36 @@
+{
+  "variant": {
+    "name": "hf-auto",
+    "schedule": "static",
+    "slots": [
+      8,
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "early": false,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "bicubic",
+    "native_library": "None"
+  },
+  "manifest": "/home/zhengyy/.cache/dj-course/extended/manifests/W5.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "annotation_instances",
+    "ge",
+    12
+  ],
+  "wait4_audit": false
+}

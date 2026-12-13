@@ -1,0 +1,79 @@
+{
+  "seed": 1212,
+  "repeats": 5,
+  "cases": [
+    "W2",
+    "W5",
+    "W3",
+    "W4",
+    "W2-shuffled",
+    "W2-half",
+    "W1"
+  ],
+  "workers_and_threads": [
+    4,
+    [
+      2,
+      1,
+      2
+    ]
+  ],
+  "auto_worker_configuration": [
+    8,
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "cases_variants": {
+    "W2": [
+      "auto-threads",
+      "base",
+      "lpt",
+      "fifo",
+      "dynamic",
+      "adaptive",
+      "lease",
+      "dynamic-lease",
+      "filter-after",
+      "filter-before"
+    ],
+    "W5": [
+      "base",
+      "dynamic",
+      "lease",
+      "filter-after",
+      "filter-before",
+      "filter-plus-queue"
+    ],
+    "W3": [
+      "base",
+      "reuse"
+    ],
+    "W4": [
+      "auto-threads",
+      "base",
+      "dynamic",
+      "adaptive",
+      "lease"
+    ],
+    "W2-shuffled": [
+      "base",
+      "lpt",
+      "dynamic"
+    ],
+    "W2-half": [
+      "base",
+      "dynamic"
+    ],
+    "W1": [
+      "base",
+      "dynamic",
+      "cli-area",
+      "libav-area",
+      "avx2-area"
+    ]
+  },
+  "launcher": "independent fork after common imports; cache warm; serial trial execution"
+}

@@ -1,0 +1,32 @@
+{
+  "output": "/home/zhengyy/.cache/dj-course/extended/runs/evidence-1797011819598941931/W5-r02-s01-filter-plus-queue",
+  "input": "/home/zhengyy/.cache/dj-course/extended/manifests/W5.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "workers": 4,
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "resources": "fixed",
+  "schedule": "dynamic",
+  "backend": "cli",
+  "scaler": "bicubic",
+  "predicate": [
+    "annotation_instances",
+    "ge",
+    12
+  ],
+  "pushdown": true,
+  "reuse": false,
+  "native_library": "/home/zhengyy/.cache/dj-course/extended/build/box2.so"
+}

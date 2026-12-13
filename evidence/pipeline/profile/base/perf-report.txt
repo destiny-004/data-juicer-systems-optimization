@@ -1,0 +1,114 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 1K of event 'cpu-clock:u'
+# Event count (approx.): 11121212010
+#
+# Overhead  Command          Shared Object                                            Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   IPC   [IPC Coverage]
+# ........  ...............  .......................................................  .......................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................................  ....................
+#
+     3.00%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d4fdd                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd4fdd
+
+     2.45%  python           python3.10                                               [.] _PyEval_EvalFrameDefault                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---_PyEval_EvalFrameDefault
+               |          
+                --2.09%--_PyFunction_Vectorcall
+                          |          
+                           --2.00%--_PyEval_EvalFrameDefault
+                                     |          
+                                      --1.27%--_PyFunction_Vectorcall
+                                                |          
+                                                 --1.18%--_PyEval_EvalFrameDefault
+                                                           |          
+                                                            --0.91%--_PyFunction_Vectorcall
+                                                                      |          
+                                                                       --0.73%--_PyEval_EvalFrameDefault
+                                                                                 |          
+                                                                                  --0.64%--_PyFunction_Vectorcall
+                                                                                            |          
+                                                                                             --0.54%--_PyEval_EvalFrameDefault
+                                                                                                       _PyFunction_Vectorcall
+                                                                                                       _PyEval_EvalFrameDefault
+
+     1.45%  python           python3.10                                               [.] 0x000000000015dc0b                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x6548669d7c0b
+               |          
+                --1.00%--0x654866ad12ef
+
+     1.45%  python           python3.10                                               [.] 0x000000000015df24                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x6548669d7f24
+               |          
+                --1.27%--0x6548669d771f
+                          |          
+                           --0.91%--0x654866ad12ef
+
+     1.09%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d5035                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd5035
+
+     1.00%  python           python3.10                                               [.] 0x000000000015cd78                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x6548669d6d78
+               |          
+                --0.64%--0x654866ad12ef
+
+     0.91%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d4ff8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd4ff8
+
+     0.91%  python           python3.10                                               [.] 0x000000000015ef38                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x6548669d8f38
+
+     0.82%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d4fff                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd4fff
+
+     0.73%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d4fb0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd4fb0
+
+     0.73%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d4fb4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd4fb4
+
+     0.73%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d5065                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd5065
+
+     0.73%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000029435e9                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2d435e9
+
+     0.64%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d500b                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd500b
+
+     0.64%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d5048                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd5048
+
+     0.54%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x0000000000f2117b                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x132117b
+
+     0.54%  fc0              ffmpeg-linux-x86_64-v7.0.2                               [.] 0x00000000027d74e7                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x2bd74e7
+
+     0.54%  python           python3.10                                               [.] 0x000000000015dfd0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---0x6548669d7fd0
+
+
+
+#
+# (Tip: To record every process run by a user: perf record -u <user>)
+#

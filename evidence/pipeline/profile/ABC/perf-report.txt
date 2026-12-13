@@ -1,0 +1,126 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 906  of event 'cpu-clock:u'
+# Event count (approx.): 9151515060
+#
+# Overhead  Command          Shared Object                                      Symbol                                                                                                                                                                            IPC   [IPC Coverage]
+# ........  ...............  .................................................  ................................................................................................................................................................................  ....................
+#
+     2.76%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000027d4fdd                                                                                                                                                            -      -            
+            |
+            ---0x2bd4fdd
+
+     2.32%  python           python3.10                                         [.] _PyEval_EvalFrameDefault                                                                                                                                                      -      -            
+            |
+            ---_PyEval_EvalFrameDefault
+               |          
+                --1.99%--_PyFunction_Vectorcall
+                          |          
+                           --1.77%--_PyEval_EvalFrameDefault
+                                     |          
+                                      --1.32%--_PyFunction_Vectorcall
+                                                |          
+                                                 --1.21%--_PyEval_EvalFrameDefault
+                                                           |          
+                                                            --0.99%--_PyFunction_Vectorcall
+                                                                      _PyEval_EvalFrameDefault
+                                                                      |          
+                                                                       --0.77%--_PyFunction_Vectorcall
+                                                                                 |          
+                                                                                  --0.66%--_PyEval_EvalFrameDefault
+
+     1.88%  python           python3.10                                         [.] 0x000000000015df24                                                                                                                                                            -      -            
+            |
+            ---0x55affc255f24
+               |          
+                --1.77%--0x55affc25571f
+                          |          
+                          |--1.10%--0x55affc34f2ef
+                          |          
+                           --0.66%--0x55affc37db5f
+
+     1.43%  python           python3.10                                         [.] 0x000000000015dc0b                                                                                                                                                            -      -            
+            |
+            ---0x55affc255c0b
+               |          
+               |--0.88%--0x55affc34f2ef
+               |          
+                --0.55%--0x55affc37db5f
+
+     1.21%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000027d4fb9                                                                                                                                                            -      -            
+            |
+            ---0x2bd4fb9
+
+     1.21%  python           python3.10                                         [.] PyDict_SetDefault                                                                                                                                                             -      -            
+            |
+            ---PyDict_SetDefault
+               PyUnicode_InternInPlace
+               0x55affc263ad8
+
+     1.10%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x0000000000f2117b                                                                                                                                                            -      -            
+            |
+            ---0x132117b
+
+     1.10%  python           python3.10                                         [.] 0x000000000015ef38                                                                                                                                                            -      -            
+            |
+            ---0x55affc256f38
+
+     0.99%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x0000000000f211ba                                                                                                                                                            -      -            
+            |
+            ---0x13211ba
+
+     0.99%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000029435e9                                                                                                                                                            -      -            
+            |
+            ---0x2d435e9
+
+     0.88%  python           python3.10                                         [.] 0x000000000015cd78                                                                                                                                                            -      -            
+            |
+            ---0x55affc254d78
+               |          
+                --0.66%--0x55affc34f2ef
+
+     0.77%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000027d5035                                                                                                                                                            -      -            
+            |
+            ---0x2bd5035
+
+     0.66%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000027d4ff8                                                                                                                                                            -      -            
+            |
+            ---0x2bd4ff8
+
+     0.66%  python           python3.10                                         [.] _PyObject_GenericGetAttrWithDict                                                                                                                                              -      -            
+            |
+            ---_PyObject_GenericGetAttrWithDict
+
+     0.55%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x000000000280c813                                                                                                                                                            -      -            
+            |
+            ---0x2c0c813
+
+     0.55%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x00000000028539a1                                                                                                                                                            -      -            
+            |
+            ---0x2c539a1
+
+     0.55%  fc0              ffmpeg-linux-x86_64-v7.0.2                         [.] 0x000000000285449a                                                                                                                                                            -      -            
+            |
+            ---0x2c5449a
+
+     0.55%  python           libc.so.6                                          [.] _int_malloc                                                                                                                                                                   -      -            
+            |
+            ---_int_malloc
+               __GI___libc_malloc (inlined)
+
+     0.55%  python           python3.10                                         [.] 0x000000000015df28                                                                                                                                                            -      -            
+            |
+            ---0x55affc255f28
+
+     0.55%  python           python3.10                                         [.] 0x000000000015dfd0                                                                                                                                                            -      -            
+            |
+            ---0x55affc255fd0
+
+
+
+#
+# (Tip: Show current config key-value pairs: perf config --list)
+#

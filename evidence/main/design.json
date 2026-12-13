@@ -1,0 +1,457 @@
+{
+  "cases": [
+    "W2",
+    "W5"
+  ],
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "repeats": 5,
+  "seed": 1228,
+  "factors": {
+    "F": "filter before",
+    "T": [
+      6,
+      [
+        1,
+        1,
+        2
+      ]
+    ],
+    "Q": "shared FIFO"
+  },
+  "baseline": [
+    [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "pipe-contiguous",
+    "filter after",
+    "one bicubic FFmpeg invocation"
+  ],
+  "modes": {
+    "W2": [
+      {
+        "name": "base",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "Q",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "T",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "TQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "F",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FT",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FTQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "hf-static",
+        "schedule": "static",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "hf-auto",
+        "schedule": "static",
+        "slots": [
+          8,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "hf-lpt",
+        "schedule": "lpt",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "pipe-lpt",
+        "schedule": "pipe-lpt",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "pipe-cost",
+        "schedule": "pipe-cost",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "prior-queue",
+        "schedule": "dynamic",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      }
+    ],
+    "W5": [
+      {
+        "name": "base",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "Q",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "T",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "TQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "F",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FT",
+        "schedule": "pipe-contiguous",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "FTQ",
+        "schedule": "pipe-fifo",
+        "slots": [
+          6,
+          [
+            1,
+            1,
+            2
+          ]
+        ],
+        "early": true,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "hf-static",
+        "schedule": "static",
+        "slots": [
+          4,
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      },
+      {
+        "name": "hf-auto",
+        "schedule": "static",
+        "slots": [
+          8,
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "early": false,
+        "cost": "metadata",
+        "backend": "cli",
+        "scaler": "bicubic",
+        "native_library": null
+      }
+    ]
+  }
+}

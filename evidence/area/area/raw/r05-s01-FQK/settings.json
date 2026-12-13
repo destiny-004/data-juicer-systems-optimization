@@ -1,0 +1,37 @@
+{
+  "variant": {
+    "name": "FQK",
+    "schedule": "pipe-fifo",
+    "slots": [
+      4,
+      [
+        2,
+        1,
+        2
+      ]
+    ],
+    "early": true,
+    "cost": "metadata",
+    "backend": "cli",
+    "scaler": "area",
+    "native_library": "None",
+    "native_filter": true
+  },
+  "manifest": "/home/zhengyy/.cache/dj-course/extended/manifests/W2-half.json",
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "predicate": [
+    "source_frames",
+    "ge",
+    24
+  ],
+  "wait4_audit": false
+}

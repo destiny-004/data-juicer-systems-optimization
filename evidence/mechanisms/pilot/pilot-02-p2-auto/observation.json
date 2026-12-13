@@ -1,0 +1,80 @@
+{
+  "case": "W2-half",
+  "samples_in": 96,
+  "samples_out": 96,
+  "jobs": 96,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    0,
+    0,
+    0
+  ],
+  "backend": "cli",
+  "scaler": "bicubic",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 2,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 320792.522965992,
+  "mapping_start": 320792.538709915,
+  "mapping_end": 320799.352112236,
+  "end": 320799.352725791,
+  "seconds": 6.829759799002204,
+  "phases": {
+    "metadata": 0.0010025289957411587,
+    "planning": 0.01474139402853325,
+    "mapping": 6.813402321015019,
+    "join_export": 0.0006135549629107118
+  },
+  "self_usage": {
+    "utime": 0.20748,
+    "stime": 0.17152,
+    "nvcsw": 474,
+    "nivcsw": 19,
+    "inblock": 0,
+    "oublock": 56,
+    "majflt": 0,
+    "minflt": 39849
+  },
+  "child_usage": {
+    "utime": 20.993639,
+    "stime": 7.717118,
+    "nvcsw": 155472,
+    "nivcsw": 25160,
+    "inblock": 403072,
+    "oublock": 306104,
+    "majflt": 3672,
+    "minflt": 2217458
+  },
+  "label": "pilot-02-p2-auto",
+  "cpu_s": 29.089757000000002,
+  "avg_cpu_fraction": 0.5324081273738551,
+  "longest_worker_s": 5.54818382312078,
+  "worker_s": {
+    "1148957": 2.950684228213504,
+    "1148958": 5.54818382312078
+  },
+  "worker_ends": {
+    "1148957": 320795.697731345,
+    "1148958": 320798.399060199
+  },
+  "drain_tail_s": 2.701328853960149,
+  "lease_wait_s": 0.0,
+  "bytes_written": 156376541,
+  "cli_calls": 96,
+  "voluntarily_switched": 148030,
+  "involuntarily_switched": 24912,
+  "video_stages_s": {},
+  "child_wall_s": 6.866790694999509
+}

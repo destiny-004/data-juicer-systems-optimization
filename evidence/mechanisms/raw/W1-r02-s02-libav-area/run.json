@@ -1,0 +1,60 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "libav",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "libav",
+  "start": 322089.82557714,
+  "mapping_start": 322089.842747873,
+  "mapping_end": 322095.589054168,
+  "end": 322095.590063472,
+  "seconds": 5.764486331958324,
+  "phases": {
+    "metadata": 0.002122470992617309,
+    "planning": 0.015048261964693666,
+    "mapping": 5.746306295040995,
+    "join_export": 0.00100930396001786
+  },
+  "self_usage": {
+    "utime": 0.12191099999999999,
+    "stime": 0.199533,
+    "nvcsw": 516,
+    "nivcsw": 32,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17188
+  },
+  "child_usage": {
+    "utime": 27.547009,
+    "stime": 2.994208,
+    "nvcsw": 51661,
+    "nivcsw": 7564,
+    "inblock": 302304,
+    "oublock": 311584,
+    "majflt": 2754,
+    "minflt": 471537
+  }
+}

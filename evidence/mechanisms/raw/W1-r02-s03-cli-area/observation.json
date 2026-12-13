@@ -1,0 +1,84 @@
+{
+  "case": "W1",
+  "samples_in": 144,
+  "samples_out": 144,
+  "jobs": 144,
+  "schedule": "static",
+  "resources": "fixed",
+  "threads": [
+    2,
+    1,
+    2
+  ],
+  "backend": "cli",
+  "scaler": "area",
+  "filter_order": "none",
+  "reuse": false,
+  "workers": 4,
+  "cpus": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "implementation": "cli",
+  "start": 322095.774532968,
+  "mapping_start": 322095.791418249,
+  "mapping_end": 322101.522630301,
+  "end": 322101.523509608,
+  "seconds": 5.748976639995817,
+  "phases": {
+    "metadata": 0.0021066769841127098,
+    "planning": 0.014778604032471776,
+    "mapping": 5.73121205199277,
+    "join_export": 0.0008793069864623249
+  },
+  "self_usage": {
+    "utime": 0.099646,
+    "stime": 0.226844,
+    "nvcsw": 487,
+    "nivcsw": 97,
+    "inblock": 0,
+    "oublock": 80,
+    "majflt": 0,
+    "minflt": 17171
+  },
+  "child_usage": {
+    "utime": 28.36269,
+    "stime": 6.065731,
+    "nvcsw": 66742,
+    "nivcsw": 28523,
+    "inblock": 302304,
+    "oublock": 310584,
+    "majflt": 2758,
+    "minflt": 1788009
+  },
+  "label": "W1-r02-s03-cli-area",
+  "cpu_s": 34.754911,
+  "avg_cpu_fraction": 0.7556760354140456,
+  "longest_worker_s": 4.721878387208562,
+  "worker_s": {
+    "1573267": 4.721878387208562,
+    "1573271": 4.258550553175155,
+    "1573272": 4.5843378560384735,
+    "1573269": 4.081584315921646
+  },
+  "worker_ends": {
+    "1573267": 322100.931629576,
+    "1573271": 322100.390109786,
+    "1573272": 322100.931266654,
+    "1573269": 322100.196430789
+  },
+  "drain_tail_s": 0.7351987870060839,
+  "lease_wait_s": 0.0,
+  "bytes_written": 158521713,
+  "cli_calls": 144,
+  "voluntarily_switched": 60277,
+  "involuntarily_switched": 28040,
+  "video_stages_s": {},
+  "child_wall_s": 5.8122847430058755
+}

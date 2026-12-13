@@ -1,0 +1,61 @@
+{
+  "budget": 8,
+  "seed": 12249,
+  "repeat_count": 5,
+  "fresh_python": false,
+  "scenarios": [
+    {
+      "scenario": "main",
+      "variants": [
+        "separate",
+        "auto",
+        "general",
+        "default",
+        "base"
+      ],
+      "workers": 4
+    },
+    {
+      "scenario": "shared",
+      "variants": [
+        "base",
+        "A",
+        "B",
+        "C",
+        "AB",
+        "AC",
+        "BC",
+        "ABC"
+      ],
+      "workers": 4
+    },
+    {
+      "scenario": "mixed",
+      "variants": [
+        "base",
+        "A",
+        "B",
+        "C",
+        "AC",
+        "ABC"
+      ],
+      "workers": 4
+    },
+    {
+      "scenario": "shuffled",
+      "variants": [
+        "base",
+        "C"
+      ],
+      "workers": 4
+    },
+    {
+      "scenario": "micro",
+      "variants": [
+        "base",
+        "B"
+      ],
+      "workers": 8
+    }
+  ]
+}

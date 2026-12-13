@@ -1,0 +1,137 @@
+{
+  "all_samples": 3954,
+  "ffmpeg_leaf_samples": 2847,
+  "resolved_ffmpeg_leaves": 2659,
+  "thread_counts": {
+    "vf#0:0": 2503,
+    "av:h264:df0": 125,
+    "av:h264:df1": 131,
+    "enc0:0:libx264": 62,
+    "ffmpeg": 21,
+    "dec0:0:h264": 3,
+    "mux0:mp4": 1,
+    "dmx0:mov,mp4,m4": 1
+  },
+  "top": [
+    {
+      "symbol": "x264_8_cabac_encode_decision_bmi2",
+      "samples": 552,
+      "share": 0.19388830347734456,
+      "entry_source": "x264_8_cabac_encode_decision_bmi2\n??:?"
+    },
+    {
+      "symbol": "x264_8_me_search_ref",
+      "samples": 183,
+      "share": 0.0642781875658588,
+      "entry_source": "x264_8_me_search_ref\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/x264/encoder/me.c:183"
+    },
+    {
+      "symbol": "x264_8_cabac_block_residual_internal_avx512",
+      "samples": 180,
+      "share": 0.06322444678609063,
+      "entry_source": "x264_8_cabac_block_residual_internal_avx512\n??:?"
+    },
+    {
+      "symbol": "x264_8_cabac_encode_bypass_bmi2",
+      "samples": 162,
+      "share": 0.05690200210748156,
+      "entry_source": "x264_8_cabac_encode_bypass_bmi2\n??:?"
+    },
+    {
+      "symbol": "refine_subpel",
+      "samples": 85,
+      "share": 0.02985598876009835,
+      "entry_source": "refine_subpel\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/x264/encoder/me.c:866"
+    },
+    {
+      "symbol": "x264_8_cabac_encode_decision_asm",
+      "samples": 80,
+      "share": 0.028099754127151388,
+      "entry_source": "x264_8_cabac_encode_decision_asm\n:?"
+    },
+    {
+      "symbol": "x264_8_hpel_filter_avx2",
+      "samples": 77,
+      "share": 0.02704601334738321,
+      "entry_source": "x264_8_hpel_filter_avx2\n??:?"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_8x8_avx512",
+      "samples": 74,
+      "share": 0.02599227256761503,
+      "entry_source": "x264_8_pixel_sad_8x8_avx512\n??:?"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_16x16_avx512",
+      "samples": 64,
+      "share": 0.02247980330172111,
+      "entry_source": "x264_8_pixel_sad_16x16_avx512\n??:?"
+    },
+    {
+      "symbol": "decode_significance_x86",
+      "samples": 53,
+      "share": 0.018616087109237796,
+      "entry_source": "decode_significance_x86\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/ffmpeg/libavcodec/x86/h264_cabac.c:48"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_x4_8x8_avx512",
+      "samples": 52,
+      "share": 0.0182648401826484,
+      "entry_source": "x264_8_pixel_sad_x4_8x8_avx512\n??:?"
+    },
+    {
+      "symbol": "x264_8_mc_weight_w16_avx2",
+      "samples": 41,
+      "share": 0.014401123990165085,
+      "entry_source": "x264_8_mc_weight_w16_avx2\n??:?"
+    },
+    {
+      "symbol": "mb_analyse_intra",
+      "samples": 40,
+      "share": 0.014049877063575694,
+      "entry_source": "mb_analyse_intra\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/x264/encoder/analyse.c:669"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_x4_16x16_avx512",
+      "samples": 39,
+      "share": 0.0136986301369863,
+      "entry_source": "x264_8_pixel_sad_x4_16x16_avx512\n??:?"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_x3_8x8_avx512",
+      "samples": 39,
+      "share": 0.0136986301369863,
+      "entry_source": "x264_8_pixel_sad_x3_8x8_avx512\n??:?"
+    },
+    {
+      "symbol": "fill_decode_caches",
+      "samples": 38,
+      "share": 0.013347383210396909,
+      "entry_source": "fill_decode_caches\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/ffmpeg/libavcodec/h264_mvpred.h:577"
+    },
+    {
+      "symbol": "get_ref_avx2",
+      "samples": 36,
+      "share": 0.012644889357218124,
+      "entry_source": "get_ref_avx2\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/x264/common/x86/mc-c.c:642"
+    },
+    {
+      "symbol": "x264_8_mc_copy_w16_aligned_sse",
+      "samples": 32,
+      "share": 0.011239901650860555,
+      "entry_source": "x264_8_mc_copy_w16_aligned_sse\n??:?"
+    },
+    {
+      "symbol": "zigzag_sub_8x8_frame",
+      "samples": 31,
+      "share": 0.010888654724271163,
+      "entry_source": "zigzag_sub_8x8_frame\n/home/zhengyy/.cache/dj-course/profile-ffmpeg/43bcb5a186170a7a/x264/common/dct.c:873"
+    },
+    {
+      "symbol": "x264_8_pixel_sad_x3_16x16_avx512",
+      "samples": 29,
+      "share": 0.010186160871092378,
+      "entry_source": "x264_8_pixel_sad_x3_16x16_avx512\n??:?"
+    }
+  ]
+}

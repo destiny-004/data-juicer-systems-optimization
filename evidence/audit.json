@@ -1,0 +1,69 @@
+{
+  "primary_timed_trials": 621,
+  "timed_trials_by_study": {
+    "main": 120,
+    "scaling": 140,
+    "area": 80,
+    "executor": 110,
+    "manual-lpt": 96,
+    "filter-and-thread-controls": 75
+  },
+  "method_timed_trials": {
+    "pipeline": 120,
+    "fusion": 115,
+    "mechanisms": 165,
+    "mechanisms/joint": 15
+  },
+  "condition_count": 111,
+  "matched_manual_lpt_partition_pairs": 32,
+  "executor_audit": {
+    "timed_trials": 110,
+    "output_rows_checked": 12680,
+    "decoded_rows_checked": 2536,
+    "decoded_conditions": 22,
+    "compared_with_p0_inputs": [
+      "W2",
+      "W5"
+    ],
+    "guard_cases": 8,
+    "passed": true
+  },
+  "correctness": {
+    "representative_rows": 13080,
+    "profile_control_rows": 144,
+    "distinct_large_assets": 512,
+    "main_wait4_children": 96
+  },
+  "summary": {
+    "csv": "business-metrics.csv",
+    "paired_comparisons": 8,
+    "rebuilt_from_job_ledgers": true
+  },
+  "environment": "environment-recheck.json",
+  "clean_replay": {
+    "evidence": "reproduction/clean/audit.json",
+    "input_hashes": {
+      "W2": 192,
+      "W5": 128
+    },
+    "packages": 169,
+    "decoded_rows": 650,
+    "conditions": 10,
+    "switch_counter_differences": 2
+  },
+  "one_command_replay": {
+    "entry_point": "bash reproduce.sh",
+    "verification_command": "DJ_REPEATS=1 bash reproduce.sh",
+    "prerequisites": "Locked dependencies and verified source media reused from cache",
+    "timed_trials": 194,
+    "symbolized_profiles": 3,
+    "business_comparisons": 8,
+    "z3_unsat_queries": 7,
+    "clean_replay_locked_packages": 169,
+    "clean_replay_matched_input_hashes": 320,
+    "clean_replay_matched_W5_outputs": 650,
+    "clean_replay_switch_counter_differences": 0,
+    "passed": true
+  },
+  "passed": true
+}

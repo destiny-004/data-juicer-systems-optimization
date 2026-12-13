@@ -1,0 +1,1081 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 2K of event 'cpu-clock:u'
+# Event count (approx.): 17265731814
+#
+# Overhead  Shared Object         Symbol                                                                                                                                                                                                                                                                                                                                                                                                                                                                  IPC   [IPC Coverage]
+# ........  ....................  ......................................................................................................................................................................................................................................................................................................................................................................................................................................................................  ....................
+#
+    13.16%  ffmpeg                [.] x264_8_cabac_encode_decision_bmi2                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---x264_8_cabac_encode_decision_bmi2
+
+     5.47%  ffmpeg                [.] x264_8_me_search_ref                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |          
+            |--5.06%--x264_8_me_search_ref
+            |          |          
+            |          |--3.12%--mb_analyse_inter_p8x8 (inlined)
+            |          |          x264_8_macroblock_analyse
+            |          |          0xffffffffffffffff
+            |          |          
+            |          |--0.77%--mb_analyse_inter_p16x16
+            |          |          x264_8_macroblock_analyse
+            |          |          0xffffffffffffffff
+            |          |          
+            |          |--0.53%--mb_analyse_inter_p8x16 (inlined)
+            |          |          x264_8_macroblock_analyse
+            |          |          0xffffffffffffffff
+            |          |          
+            |          |--0.36%--slicetype_mb_cost
+            |          |          slicetype_slice_cost
+            |          |          slicetype_frame_cost
+            |          |          |          
+            |          |           --0.28%--scenecut_internal
+            |          |                     0xffffffffffffffff
+            |          |          
+            |           --0.28%--mb_analyse_inter_p16x8
+            |                     x264_8_macroblock_analyse
+            |                     0xffffffffffffffff
+            |          
+            |--0.20%--x264_predictor_roundclip_mmx2 (inlined)
+            |          x264_8_me_search_ref
+            |          
+             --0.16%--x264_clip3 (inlined)
+                       x264_8_me_search_ref
+
+     4.17%  ffmpeg                [.] x264_8_cabac_encode_bypass_bmi2                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_cabac_encode_bypass_bmi2
+
+     3.36%  ffmpeg                [.] x264_8_cabac_block_residual_internal_avx512                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---x264_8_cabac_block_residual_internal_avx512
+
+     2.11%  ffmpeg                [.] x264_8_pixel_sad_8x8_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---x264_8_pixel_sad_8x8_avx512
+               |          
+                --0.36%--0xffffffffffffffff
+
+     2.03%  ffmpeg                [.] refine_subpel                                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |
+            ---refine_subpel
+               |          
+               |--1.54%--x264_8_me_search_ref
+               |          |          
+               |          |--1.05%--mb_analyse_inter_p8x8 (inlined)
+               |          |          x264_8_macroblock_analyse
+               |          |          0xffffffffffffffff
+               |          |          
+               |           --0.24%--mb_analyse_inter_p16x16
+               |                     x264_8_macroblock_analyse
+               |                     0xffffffffffffffff
+               |          
+                --0.49%--x264_8_macroblock_analyse
+                          0xffffffffffffffff
+
+     2.03%  ffmpeg                [.] x264_8_cabac_encode_decision_asm                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---x264_8_cabac_encode_decision_asm
+
+     1.98%  ffmpeg                [.] x264_8_hpel_filter_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---x264_8_hpel_filter_avx2
+
+     1.42%  ffmpeg                [.] x264_8_pixel_sad_x4_8x8_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                      -      -            
+            |
+            ---x264_8_pixel_sad_x4_8x8_avx512
+
+     1.30%  ffmpeg                [.] ff_h264_decode_mb_cabac                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |          
+            |--0.36%--ff_h264_decode_mb_cabac
+            |          decode_slice
+            |          ff_h264_execute_decode_slices
+            |          decode_nal_units (inlined)
+            |          h264_decode_frame
+            |          decode_simple_internal (inlined)
+            |          decode_simple_receive_frame (inlined)
+            |          decode_receive_frame_internal
+            |          avcodec_send_packet
+            |          packet_decode (inlined)
+            |          decoder_thread
+            |          task_wrapper
+            |          start_thread
+            |          
+            |--0.16%--write_back_motion_list (inlined)
+            |          write_back_motion (inlined)
+            |          
+            |--0.16%--decode_cabac_residual_nondc (inlined)
+            |          
+             --0.16%--decode_cabac_luma_residual (inlined)
+                       ff_h264_decode_mb_cabac
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       packet_decode (inlined)
+                       decoder_thread
+                       task_wrapper
+                       start_thread
+
+     1.26%  python3.10            [.] _PyEval_EvalFrameDefault                                                                                                                                                                                                                                                                                                                                                                                                                                            -      -            
+            |
+            ---_PyEval_EvalFrameDefault
+               |          
+                --1.05%--_PyFunction_Vectorcall
+                          |          
+                           --0.97%--_PyEval_EvalFrameDefault
+                                     |          
+                                      --0.85%--_PyFunction_Vectorcall
+                                                |          
+                                                 --0.73%--_PyEval_EvalFrameDefault
+                                                           |          
+                                                            --0.57%--_PyFunction_Vectorcall
+                                                                      |          
+                                                                       --0.53%--_PyEval_EvalFrameDefault
+                                                                                 |          
+                                                                                  --0.36%--_PyFunction_Vectorcall
+                                                                                            _PyEval_EvalFrameDefault
+                                                                                            |          
+                                                                                             --0.32%--_PyFunction_Vectorcall
+                                                                                                       |          
+                                                                                                        --0.24%--_PyEval_EvalFrameDefault
+                                                                                                                  _PyFunction_Vectorcall
+                                                                                                                  |          
+                                                                                                                   --0.20%--_PyEval_EvalFrameDefault
+                                                                                                                             _PyFunction_Vectorcall
+                                                                                                                             _PyEval_EvalFrameDefault
+
+     1.22%  ffmpeg                [.] x264_8_macroblock_analyse                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |          
+            |--0.53%--x264_8_macroblock_analyse
+            |          |          
+            |           --0.49%--0xffffffffffffffff
+            |          
+             --0.45%--mb_analyse_inter_p8x8 (inlined)
+                       x264_8_macroblock_analyse
+                       0xffffffffffffffff
+
+     1.22%  ffmpeg                [.] x264_8_pixel_sad_16x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |
+            ---x264_8_pixel_sad_16x16_avx512
+
+     1.17%  ffmpeg                [.] decode_significance_x86                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---decode_significance_x86
+               decode_cabac_residual_internal (inlined)
+               |          
+               |--0.93%--decode_cabac_residual_nondc_internal
+               |          decode_cabac_residual_nondc (inlined)
+               |          |          
+               |           --0.85%--decode_cabac_luma_residual (inlined)
+               |                     ff_h264_decode_mb_cabac
+               |                     decode_slice
+               |                     ff_h264_execute_decode_slices
+               |                     decode_nal_units (inlined)
+               |                     h264_decode_frame
+               |                     decode_simple_internal (inlined)
+               |                     decode_simple_receive_frame (inlined)
+               |                     decode_receive_frame_internal
+               |                     avcodec_send_packet
+               |                     |          
+               |                     |--0.65%--packet_decode (inlined)
+               |                     |          decoder_thread
+               |                     |          task_wrapper
+               |                     |          start_thread
+               |                     |          |          
+               |                     |           --0.28%--__clone3 (inlined)
+               |                     |          
+               |                      --0.20%--try_decode_frame
+               |                                avformat_find_stream_info
+               |                                ifile_open
+               |                                open_files
+               |                                0xffffffffffffffff
+               |          
+                --0.24%--decode_cabac_residual_dc_internal
+                          decode_cabac_residual_dc (inlined)
+
+     1.17%  ffmpeg                [.] x264_8_macroblock_cache_load_progressive                                                                                                                                                                                                                                                                                                                                                                                                                            -      -            
+            |          
+            |--0.61%--macroblock_cache_load_neighbours (inlined)
+            |          macroblock_cache_load (inlined)
+            |          x264_8_macroblock_cache_load_progressive
+            |          slice_write
+            |          0xffffffffffffffff
+            |          
+             --0.32%--macroblock_cache_load (inlined)
+                       x264_8_macroblock_cache_load_progressive
+                       slice_write
+                       0xffffffffffffffff
+
+     1.13%  ffmpeg                [.] mb_analyse_intra                                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |          
+             --1.01%--mb_analyse_intra
+                       x264_8_macroblock_analyse
+                       0xffffffffffffffff
+
+     1.09%  libc.so.6             [.] __memmove_avx512_unaligned_erms                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---__memmove_avx512_unaligned_erms
+               |          
+               |--0.45%--memcpy (inlined)
+               |          |          
+               |           --0.32%--plane_expand_border (inlined)
+               |          
+                --0.20%--filter_frame
+                          ff_filter_frame_framed (inlined)
+                          ff_filter_frame_to_filter (inlined)
+                          ff_filter_activate_default (inlined)
+                          ff_filter_activate
+                          push_frame (inlined)
+                          av_buffersrc_add_frame_flags
+                          send_frame (inlined)
+                          filter_thread
+                          task_wrapper
+                          start_thread
+
+     1.05%  ffmpeg                [.] x264_8_pixel_sad_x3_8x8_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                      -      -            
+            |
+            ---x264_8_pixel_sad_x3_8x8_avx512
+
+     1.01%  ffmpeg                [.] x264_8_pixel_sad_x3_16x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---x264_8_pixel_sad_x3_16x16_avx512
+
+     0.97%  ffmpeg                [.] x264_8_pixel_sad_x4_16x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---x264_8_pixel_sad_x4_16x16_avx512
+
+     0.93%  ffmpeg                [.] decode_cabac_residual_nondc_internal                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |          
+            |--0.36%--decode_significance_8x8_x86 (inlined)
+            |          decode_cabac_residual_internal (inlined)
+            |          decode_cabac_residual_nondc_internal
+            |          decode_cabac_residual_nondc (inlined)
+            |          decode_cabac_luma_residual (inlined)
+            |          ff_h264_decode_mb_cabac
+            |          decode_slice
+            |          ff_h264_execute_decode_slices
+            |          decode_nal_units (inlined)
+            |          h264_decode_frame
+            |          decode_simple_internal (inlined)
+            |          decode_simple_receive_frame (inlined)
+            |          decode_receive_frame_internal
+            |          avcodec_send_packet
+            |          packet_decode (inlined)
+            |          decoder_thread
+            |          task_wrapper
+            |          start_thread
+            |          |          
+            |           --0.24%--__clone3 (inlined)
+            |          
+            |--0.28%--decode_cabac_residual_internal (inlined)
+            |          decode_cabac_residual_nondc_internal
+            |          decode_cabac_residual_nondc (inlined)
+            |          |          
+            |           --0.24%--decode_cabac_luma_residual (inlined)
+            |                     ff_h264_decode_mb_cabac
+            |                     decode_slice
+            |                     ff_h264_execute_decode_slices
+            |                     decode_nal_units (inlined)
+            |                     h264_decode_frame
+            |                     decode_simple_internal (inlined)
+            |                     decode_simple_receive_frame (inlined)
+            |                     decode_receive_frame_internal
+            |                     avcodec_send_packet
+            |                     |          
+            |                      --0.16%--packet_decode (inlined)
+            |                                decoder_thread
+            |                                task_wrapper
+            |                                start_thread
+            |          
+             --0.24%--get_cabac_bypass_sign_x86 (inlined)
+                       decode_cabac_residual_internal (inlined)
+                       decode_cabac_residual_nondc_internal
+                       decode_cabac_residual_nondc (inlined)
+                       decode_cabac_luma_residual (inlined)
+                       ff_h264_decode_mb_cabac
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       |          
+                        --0.16%--packet_decode (inlined)
+                                  decoder_thread
+                                  task_wrapper
+                                  start_thread
+
+     0.93%  ffmpeg                [.] get_ref_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                                        -      -            
+            |
+            ---get_ref_avx2
+               |          
+                --0.85%--refine_subpel
+                          |          
+                           --0.73%--x264_8_me_search_ref
+                                     |          
+                                     |--0.41%--mb_analyse_inter_p8x8 (inlined)
+                                     |          x264_8_macroblock_analyse
+                                     |          0xffffffffffffffff
+                                     |          
+                                      --0.20%--mb_analyse_inter_p16x16
+                                                x264_8_macroblock_analyse
+                                                0xffffffffffffffff
+
+     0.89%  python3.10            [.] 0x000000000015e1db                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb0178571db
+               |          
+               |--0.57%--0x5bb01795032f
+               |          |          
+               |           --0.16%--PyGC_Collect
+               |                     Py_FinalizeEx
+               |                     Py_RunMain
+               |                     Py_BytesMain
+               |                     __libc_start_call_main
+               |                     __libc_start_main_impl (inlined)
+               |                     _start
+               |          
+                --0.32%--0x5bb01797e9df
+                          |          
+                           --0.16%--0x5bb01797e0a5
+                                     Py_FinalizeEx
+                                     Py_RunMain
+                                     Py_BytesMain
+                                     __libc_start_call_main
+                                     __libc_start_main_impl (inlined)
+                                     _start
+
+     0.85%  ffmpeg                [.] hl_decode_mb_simple_8                                                                                                                                                                                                                                                                                                                                                                                                                                               -      -            
+            |          
+            |--0.41%--hl_motion_420_simple_8 (inlined)
+            |          hl_decode_mb_simple_8
+            |          decode_slice
+            |          ff_h264_execute_decode_slices
+            |          decode_nal_units (inlined)
+            |          h264_decode_frame
+            |          decode_simple_internal (inlined)
+            |          decode_simple_receive_frame (inlined)
+            |          decode_receive_frame_internal
+            |          avcodec_send_packet
+            |          packet_decode (inlined)
+            |          decoder_thread
+            |          task_wrapper
+            |          start_thread
+            |          |          
+            |           --0.28%--__clone3 (inlined)
+            |          
+             --0.16%--hl_decode_mb_simple_8
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       packet_decode (inlined)
+                       decoder_thread
+                       task_wrapper
+                       start_thread
+
+     0.85%  ffmpeg                [.] x264_8_mc_weight_w8_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                            -      -            
+            |
+            ---x264_8_mc_weight_w8_avx2
+
+     0.81%  ffmpeg                [.] x264_8_macroblock_write_cabac                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |          
+            |--0.41%--cabac_cbf_ctxidxinc (inlined)
+            |          macroblock_write_cabac_internal (inlined)
+            |          x264_8_macroblock_write_cabac
+            |          slice_write
+            |          0xffffffffffffffff
+            |          
+             --0.28%--macroblock_write_cabac_internal (inlined)
+                       x264_8_macroblock_write_cabac
+                       slice_write
+                       0xffffffffffffffff
+
+     0.77%  ffmpeg                [.] x264_8_frame_expand_border_filtered                                                                                                                                                                                                                                                                                                                                                                                                                                 -      -            
+            |          
+             --0.73%--plane_expand_border (inlined)
+                       x264_8_frame_expand_border_filtered
+                       fdec_filter_row
+                       slice_write
+                       0xffffffffffffffff
+
+     0.77%  ffmpeg                [.] x264_8_mc_weight_w16_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---x264_8_mc_weight_w16_avx2
+
+     0.77%  ffmpeg                [.] x264_8_pixel_avg2_w8_mmx2                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---x264_8_pixel_avg2_w8_mmx2
+               |          
+                --0.36%--0xffffffffffffffff
+
+     0.77%  ffmpeg                [.] zigzag_sub_8x8_frame                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |
+            ---zigzag_sub_8x8_frame
+               x264_mb_encode_i8x8 (inlined)
+               |          
+               |--0.45%--mb_analyse_intra
+               |          x264_8_macroblock_analyse
+               |          0xffffffffffffffff
+               |          
+                --0.32%--macroblock_encode_internal (inlined)
+                          x264_8_macroblock_encode
+                          slice_write
+                          0xffffffffffffffff
+
+     0.77%  python3.10            [.] 0x000000000015e554                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017857554
+               |          
+                --0.65%--0x5bb017856cea
+                          |          
+                          |--0.41%--0x5bb01795032f
+                          |          
+                           --0.24%--0x5bb01797e9df
+
+     0.73%  ffmpeg                [.] x264_8_mc_copy_w16_aligned_sse                                                                                                                                                                                                                                                                                                                                                                                                                                      -      -            
+            |
+            ---x264_8_mc_copy_w16_aligned_sse
+
+     0.69%  ffmpeg                [.] fill_decode_caches                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---fill_decode_caches
+               |          
+               |--0.41%--ff_h264_decode_mb_cabac
+               |          decode_slice
+               |          ff_h264_execute_decode_slices
+               |          decode_nal_units (inlined)
+               |          h264_decode_frame
+               |          decode_simple_internal (inlined)
+               |          decode_simple_receive_frame (inlined)
+               |          decode_receive_frame_internal
+               |          avcodec_send_packet
+               |          packet_decode (inlined)
+               |          decoder_thread
+               |          task_wrapper
+               |          start_thread
+               |          |          
+               |           --0.16%--__clone3 (inlined)
+               |          
+                --0.28%--decode_mb_skip (inlined)
+                          ff_h264_decode_mb_cabac
+                          decode_slice
+                          ff_h264_execute_decode_slices
+                          decode_nal_units (inlined)
+                          h264_decode_frame
+                          decode_simple_internal (inlined)
+                          decode_simple_receive_frame (inlined)
+                          decode_receive_frame_internal
+                          avcodec_send_packet
+                          packet_decode (inlined)
+                          decoder_thread
+                          task_wrapper
+                          start_thread
+                          |          
+                           --0.16%--__clone3 (inlined)
+
+     0.69%  ffmpeg                [.] x264_8_zigzag_sub_4x4ac_frame_avx                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---x264_8_zigzag_sub_4x4ac_frame_avx
+
+     0.65%  ffmpeg                [.] ff_yuv2yuvX_avx2.loop                                                                                                                                                                                                                                                                                                                                                                                                                                               -      -            
+            |
+            ---ff_yuv2yuvX_avx2.loop
+               |          
+               |--0.41%--chr_planar_vscale
+               |          swscale (inlined)
+               |          scale_internal
+               |          sws_receive_slice
+               |          sws_scale_frame
+               |          scale_frame
+               |          filter_frame
+               |          ff_filter_frame_framed (inlined)
+               |          ff_filter_frame_to_filter (inlined)
+               |          ff_filter_activate_default (inlined)
+               |          ff_filter_activate
+               |          push_frame (inlined)
+               |          av_buffersrc_add_frame_flags
+               |          send_frame (inlined)
+               |          filter_thread
+               |          task_wrapper
+               |          start_thread
+               |          |          
+               |           --0.20%--__clone3 (inlined)
+               |          
+                --0.24%--lum_planar_vscale
+                          swscale (inlined)
+                          scale_internal
+                          sws_receive_slice
+                          sws_scale_frame
+                          scale_frame
+                          filter_frame
+                          ff_filter_frame_framed (inlined)
+                          ff_filter_frame_to_filter (inlined)
+                          ff_filter_activate_default (inlined)
+                          ff_filter_activate
+                          push_frame (inlined)
+                          av_buffersrc_add_frame_flags
+                          send_frame (inlined)
+                          filter_thread
+                          task_wrapper
+                          start_thread
+                          |          
+                           --0.16%--__clone3 (inlined)
+
+     0.65%  ffmpeg                [.] x264_8_pixel_sad_4x4_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---x264_8_pixel_sad_4x4_avx512
+
+     0.61%  ffmpeg                [.] x264_8_mc_chroma_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                               -      -            
+            |
+            ---x264_8_mc_chroma_avx2
+
+     0.61%  ffmpeg                [.] x264_8_pixel_var_16x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |
+            ---x264_8_pixel_var_16x16_avx512
+
+     0.57%  ffmpeg                [.] loop_filter                                                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |          
+             --0.24%--fill_filter_caches_inter (inlined)
+                       fill_filter_caches (inlined)
+                       loop_filter
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       packet_decode (inlined)
+                       decoder_thread
+                       task_wrapper
+                       start_thread
+                       |          
+                        --0.16%--__clone3 (inlined)
+
+     0.57%  python3.10            [.] 0x000000000015f568                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017858568
+
+     0.53%  ffmpeg                [.] get_cabac                                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---get_cabac_inline_x86 (inlined)
+               get_cabac
+               |          
+                --0.41%--decode_cabac_residual_internal (inlined)
+                          decode_cabac_residual_nondc_internal
+                          decode_cabac_residual_nondc (inlined)
+                          |          
+                           --0.36%--decode_cabac_luma_residual (inlined)
+                                     ff_h264_decode_mb_cabac
+                                     decode_slice
+                                     ff_h264_execute_decode_slices
+                                     decode_nal_units (inlined)
+                                     h264_decode_frame
+                                     decode_simple_internal (inlined)
+                                     decode_simple_receive_frame (inlined)
+                                     decode_receive_frame_internal
+                                     avcodec_send_packet
+                                     |          
+                                      --0.32%--packet_decode (inlined)
+                                                decoder_thread
+                                                task_wrapper
+                                                start_thread
+
+     0.49%  ffmpeg                [.] slicetype_mb_cost                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |          
+             --0.45%--slicetype_mb_cost
+                       slicetype_slice_cost
+                       slicetype_frame_cost
+                       |          
+                       |--0.28%--scenecut_internal
+                       |          scenecut (inlined)
+                       |          x264_8_slicetype_analyse
+                       |          0xffffffffffffffff
+                       |          
+                        --0.16%--x264_8_weights_analyse
+                                  0xffffffffffffffff
+
+     0.49%  ffmpeg                [.] x264_8_pixel_avg2_w16_sse2                                                                                                                                                                                                                                                                                                                                                                                                                                          -      -            
+            |
+            ---x264_8_pixel_avg2_w16_sse2
+               |          
+                --0.28%--0xffffffffffffffff
+
+     0.49%  ffmpeg                [.] 0x0000000000278593                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.49%  python3.10            [.] 0x000000000015d3b8                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb0178563b8
+               |          
+               |--0.28%--0x5bb01795032f
+               |          
+                --0.20%--0x5bb01797e9df
+
+     0.45%  ffmpeg                [.] mc_part_420_simple_8                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |          
+            |--0.20%--mc_dir_part (inlined)
+            |          mc_part_std (inlined)
+            |          mc_part_420_simple_8
+            |          hl_motion_420_simple_8 (inlined)
+            |          hl_decode_mb_simple_8
+            |          decode_slice
+            |          ff_h264_execute_decode_slices
+            |          decode_nal_units (inlined)
+            |          h264_decode_frame
+            |          decode_simple_internal (inlined)
+            |          decode_simple_receive_frame (inlined)
+            |          decode_receive_frame_internal
+            |          avcodec_send_packet
+            |          packet_decode (inlined)
+            |          decoder_thread
+            |          task_wrapper
+            |          start_thread
+            |          
+             --0.16%--mc_part_420_simple_8
+                       hl_motion_420_simple_8 (inlined)
+                       hl_decode_mb_simple_8
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       packet_decode (inlined)
+                       decoder_thread
+                       task_wrapper
+                       start_thread
+
+     0.41%  ffmpeg                [.] x264_8_pixel_sad_x3_8x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_pixel_sad_x3_8x16_avx512
+
+     0.41%  ffmpeg                [.] 0x0000000000278574                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.41%  python3.10            [.] PyDict_SetDefault                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+            |
+            ---PyDict_SetDefault
+               |          
+                --0.36%--PyUnicode_InternInPlace
+                          0x5bb0178650a8
+
+     0.36%  ffmpeg                [.] ff_put_pixels16_sse2.loop                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---ff_put_pixels16_sse2.loop
+               hl_motion_420_simple_8 (inlined)
+               hl_decode_mb_simple_8
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.36%  ffmpeg                [.] x264_8_predict_lossless_4x4                                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---x264_8_predict_lossless_4x4
+               mb_analyse_intra
+               x264_8_macroblock_analyse
+               0xffffffffffffffff
+
+     0.36%  ffmpeg                [.] x264_8_zigzag_sub_4x4_frame_avx                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_zigzag_sub_4x4_frame_avx
+
+     0.32%  ffmpeg                [.] decode_cabac_mb_mvd                                                                                                                                                                                                                                                                                                                                                                                                                                                 -      -            
+            |          
+             --0.16%--get_cabac_inline_x86 (inlined)
+                       get_cabac (inlined)
+                       decode_cabac_mb_mvd
+                       ff_h264_decode_mb_cabac
+                       decode_slice
+                       ff_h264_execute_decode_slices
+                       decode_nal_units (inlined)
+                       h264_decode_frame
+                       decode_simple_internal (inlined)
+                       decode_simple_receive_frame (inlined)
+                       decode_receive_frame_internal
+                       avcodec_send_packet
+                       packet_decode (inlined)
+                       decoder_thread
+                       task_wrapper
+                       start_thread
+
+     0.32%  ffmpeg                [.] get_cabac_noinline                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---get_cabac_inline_x86 (inlined)
+               get_cabac_noinline
+               |          
+                --0.16%--ff_h264_decode_mb_cabac
+                          decode_slice
+                          ff_h264_execute_decode_slices
+                          decode_nal_units (inlined)
+                          h264_decode_frame
+                          decode_simple_internal (inlined)
+                          decode_simple_receive_frame (inlined)
+                          decode_receive_frame_internal
+                          avcodec_send_packet
+                          packet_decode (inlined)
+                          decoder_thread
+                          task_wrapper
+                          start_thread
+
+     0.32%  ffmpeg                [.] x264_8_macroblock_cache_save                                                                                                                                                                                                                                                                                                                                                                                                                                        -      -            
+            |          
+             --0.28%--x264_8_macroblock_cache_save
+                       slice_write
+                       0xffffffffffffffff
+
+     0.32%  ffmpeg                [.] x264_8_mc_copy_w8_mmx                                                                                                                                                                                                                                                                                                                                                                                                                                               -      -            
+            |
+            ---x264_8_mc_copy_w8_mmx
+
+     0.32%  ffmpeg                [.] 0x000000000027858a                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.32%  python3.10            [.] 0x000000000015e600                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017857600
+               |          
+                --0.20%--0x5bb017856cea
+                          0x5bb01797e9df
+                          |          
+                           --0.16%--Py_FinalizeEx
+                                     Py_RunMain
+                                     Py_BytesMain
+                                     __libc_start_call_main
+                                     __libc_start_main_impl (inlined)
+                                     _start
+
+     0.28%  ffmpeg                [.] slice_write                                                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---slice_write
+               0xffffffffffffffff
+
+     0.28%  ffmpeg                [.] x264_8_load_deinterleave_chroma_fenc_avx512                                                                                                                                                                                                                                                                                                                                                                                                                         -      -            
+            |
+            ---x264_8_load_deinterleave_chroma_fenc_avx512
+
+     0.28%  ffmpeg                [.] x264_8_mb_predict_mv                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |          
+             --0.20%--x264_8_mb_predict_mv
+                       mb_analyse_inter_p8x8 (inlined)
+                       x264_8_macroblock_analyse
+                       0xffffffffffffffff
+
+     0.28%  ffmpeg                [.] x264_8_pixel_sad_8x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                        -      -            
+            |
+            ---x264_8_pixel_sad_8x16_avx512
+
+     0.28%  ffmpeg                [.] x264_8_pixel_sad_x3_16x8_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_pixel_sad_x3_16x8_avx512
+
+     0.28%  ffmpeg                [.] x264_8_pixel_sad_x4_8x16_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_pixel_sad_x4_8x16_avx512
+
+     0.28%  ffmpeg                [.] x264_8_predict_8x8_filter_ssse3                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_predict_8x8_filter_ssse3
+
+     0.28%  libc.so.6             [.] __memset_avx512_unaligned_erms                                                                                                                                                                                                                                                                                                                                                                                                                                      -      -            
+            |
+            ---__memset_avx512_unaligned_erms
+               |          
+                --0.16%--pool_alloc_buffer (inlined)
+                          av_buffer_pool_get
+
+     0.28%  python3.10            [.] _PyObject_GenericGetAttrWithDict                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---_PyObject_GenericGetAttrWithDict
+               |          
+                --0.16%--0x5bb017888160
+
+     0.24%  ffmpeg                [.] ff_h264_pred_direct_motion                                                                                                                                                                                                                                                                                                                                                                                                                                          -      -            
+     0.24%  ffmpeg                [.] x264_8_mb_encode_chroma                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |          
+             --0.20%--mb_encode_chroma_internal (inlined)
+                       x264_8_mb_encode_chroma
+                       macroblock_encode_internal (inlined)
+                       x264_8_macroblock_encode
+                       slice_write
+                       0xffffffffffffffff
+
+     0.24%  ffmpeg                [.] x264_8_mb_predict_mv_ref16x16                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |
+            ---x264_8_mb_predict_mv_ref16x16
+               mb_analyse_inter_p16x16
+               x264_8_macroblock_analyse
+               0xffffffffffffffff
+
+     0.24%  ffmpeg                [.] x264_8_pixel_sad_x4_16x8_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_pixel_sad_x4_16x8_avx512
+
+     0.24%  ffmpeg                [.] x264_8_plane_copy_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                            -      -            
+            |
+            ---x264_8_plane_copy_avx512
+
+     0.24%  ffmpeg                [.] x264_8_predict_lossless_16x16                                                                                                                                                                                                                                                                                                                                                                                                                                       -      -            
+            |
+            ---x264_8_predict_lossless_16x16
+               |          
+                --0.20%--mb_analyse_intra
+                          x264_8_macroblock_analyse
+                          0xffffffffffffffff
+
+     0.24%  ffmpeg                [.] 0x0000000000278585                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.24%  ffmpeg                [.] 0x0000000000278598                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.24%  python3.10            [.] 0x000000000015de27                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017856e27
+               |          
+                --0.20%--0x5bb01795032f
+
+     0.24%  python3.10            [.] 0x000000000015e558                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017857558
+               |          
+                --0.16%--0x5bb017856cea
+
+     0.20%  ffmpeg                [.] scale_internal                                                                                                                                                                                                                                                                                                                                                                                                                                                      -      -            
+            |
+            ---swscale (inlined)
+               scale_internal
+               sws_receive_slice
+               sws_scale_frame
+               scale_frame
+               filter_frame
+               ff_filter_frame_framed (inlined)
+               ff_filter_frame_to_filter (inlined)
+               ff_filter_activate_default (inlined)
+               ff_filter_activate
+               push_frame (inlined)
+               av_buffersrc_add_frame_flags
+               send_frame (inlined)
+               filter_thread
+               task_wrapper
+               start_thread
+               |          
+                --0.16%--__clone3 (inlined)
+
+     0.20%  ffmpeg                [.] x264_8_macroblock_encode                                                                                                                                                                                                                                                                                                                                                                                                                                            -      -            
+     0.20%  ffmpeg                [.] x264_8_mc_copy_w16_mmx                                                                                                                                                                                                                                                                                                                                                                                                                                              -      -            
+            |
+            ---x264_8_mc_copy_w16_mmx
+
+     0.20%  ffmpeg                [.] x264_8_memcpy_aligned_avx512                                                                                                                                                                                                                                                                                                                                                                                                                                        -      -            
+            |
+            ---x264_8_memcpy_aligned_avx512
+
+     0.20%  ffmpeg                [.] 0x000000000027854b                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.20%  libc.so.6             [.] _int_free                                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---_int_free
+
+     0.20%  libc.so.6             [.] pthread_mutex_lock@@GLIBC_2.2.5                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+     0.20%  python3.10            [.] _PyObject_GenericSetAttrWithDict                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---_PyObject_GenericSetAttrWithDict
+               |          
+                --0.16%--PyObject_SetAttr
+
+     0.20%  python3.10            [.] 0x000000000015ec44                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017857c44
+               0x5bb017857594
+
+     0.16%  ffmpeg                [.] analyse_update_cache                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+     0.16%  ffmpeg                [.] decode_cabac_mb_skip                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |
+            ---decode_cabac_mb_skip
+               ff_h264_decode_mb_cabac
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+               __clone3 (inlined)
+
+     0.16%  ffmpeg                [.] ff_avg_pixels16_sse2.loop                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---ff_avg_pixels16_sse2.loop
+               hl_motion_420_simple_8 (inlined)
+               hl_decode_mb_simple_8
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] ff_deblock_h_chroma_8_avx                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---..@8895.end (inlined)
+               loop_filter
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] ff_deblock_h_luma_8_avx                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---..@3309.end (inlined)
+               loop_filter
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] ff_deblock_v_chroma_8_avx                                                                                                                                                                                                                                                                                                                                                                                                                                           -      -            
+            |
+            ---..@8673.end (inlined)
+               loop_filter
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] ff_deblock_v_luma_8_avx                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---..@2921.end (inlined)
+               loop_filter
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] ff_fill_rectangle                                                                                                                                                                                                                                                                                                                                                                                                                                                   -      -            
+     0.16%  ffmpeg                [.] ff_h264_filter_mb_fast                                                                                                                                                                                                                                                                                                                                                                                                                                              -      -            
+     0.16%  ffmpeg                [.] ff_h264_hl_decode_mb                                                                                                                                                                                                                                                                                                                                                                                                                                                -      -            
+            |
+            ---ff_h264_hl_decode_mb
+               decode_slice
+               ff_h264_execute_decode_slices
+               decode_nal_units (inlined)
+               h264_decode_frame
+               decode_simple_internal (inlined)
+               decode_simple_receive_frame (inlined)
+               decode_receive_frame_internal
+               avcodec_send_packet
+               packet_decode (inlined)
+               decoder_thread
+               task_wrapper
+               start_thread
+
+     0.16%  ffmpeg                [.] mb_encode_i16x16                                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+     0.16%  ffmpeg                [.] x264_8_cabac_encode_terminal_asm                                                                                                                                                                                                                                                                                                                                                                                                                                    -      -            
+            |
+            ---x264_8_cabac_encode_terminal_asm
+
+     0.16%  ffmpeg                [.] x264_8_frame_init_lowres_core_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---x264_8_frame_init_lowres_core_avx2
+
+     0.16%  ffmpeg                [.] x264_8_mb_predict_mv_16x16                                                                                                                                                                                                                                                                                                                                                                                                                                          -      -            
+     0.16%  ffmpeg                [.] x264_8_pixel_asd8_ssse3                                                                                                                                                                                                                                                                                                                                                                                                                                             -      -            
+            |
+            ---x264_8_pixel_asd8_ssse3
+
+     0.16%  ffmpeg                [.] x264_8_plane_copy_interleave_core_sse2                                                                                                                                                                                                                                                                                                                                                                                                                              -      -            
+            |
+            ---x264_8_plane_copy_interleave_core_sse2
+
+     0.16%  ffmpeg                [.] x264_8_predict_8x8_ddl_avx                                                                                                                                                                                                                                                                                                                                                                                                                                          -      -            
+            |
+            ---x264_8_predict_8x8_ddl_avx
+
+     0.16%  ffmpeg                [.] x264_8_predict_8x8c_p_core_avx2                                                                                                                                                                                                                                                                                                                                                                                                                                     -      -            
+            |
+            ---x264_8_predict_8x8c_p_core_avx2
+
+     0.16%  ffmpeg                [.] x264_8_ratecontrol_mb                                                                                                                                                                                                                                                                                                                                                                                                                                               -      -            
+            |
+            ---x264_8_ratecontrol_mb
+               slice_write
+               0xffffffffffffffff
+
+     0.16%  ffmpeg                [.] 0x0000000000278537                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+     0.16%  python3.10            [.] 0x000000000014f38e                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb01784838e
+
+     0.16%  python3.10            [.] 0x000000000015d3c3                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb0178563c3
+
+     0.16%  python3.10            [.] 0x000000000015ebb3                                                                                                                                                                                                                                                                                                                                                                                                                                                  -      -            
+            |
+            ---0x5bb017857bb3
+
+
+
+#
+# (Tip: For a higher level overview, try: perf report --sort comm,dso)
+#

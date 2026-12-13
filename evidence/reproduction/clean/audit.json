@@ -1,0 +1,129 @@
+{
+  "command": [
+    "bash",
+    "reproduce.sh",
+    "smoke",
+    "/tmp/dj-unified-verify-rymgdceb/check/reproduction/clean/measured"
+  ],
+  "initial_absence": {
+    "venv": true,
+    "workloads/media": true,
+    "workloads/manifests": true,
+    "workloads/runs": true
+  },
+  "checkout": "/tmp/dj-clean-x3pa72bj/source",
+  "locked": 169,
+  "w5_media_source": "published pre-benchmark input bytes; annotation rows reconstructed from source blobs",
+  "cached_downloads": [
+    "uv",
+    "uv package cache",
+    "original W3C MP4s",
+    "original MOT17 Git blobs"
+  ],
+  "network_for_uv": "offline",
+  "input_hashes": {
+    "W2": 192,
+    "W5": 128
+  },
+  "conditions": 10,
+  "verified_output_rows": 650,
+  "run_audit": {
+    "usage_audit": [
+      {
+        "mode": "audit-fifo",
+        "compared_children": 32,
+        "difference_count": 0,
+        "counter_differences": [],
+        "first_media_s": 0.09663831599755213,
+        "media_span_s": 1.4111257169861346,
+        "finish_skew_s": 0.20203765598125756,
+        "last_worker_busy_s": 1.406474641931709,
+        "max_worker_busy_s": 1.406474641931709,
+        "idle_tail_worker_s": 0.6766478259814903,
+        "idle_inside_worker_s": 0.023366416979115456,
+        "tail_to_map_return_s": 0.6242165510193445,
+        "media_worker_nvcsw": 64,
+        "media_reaped_child_nvcsw": 10698,
+        "media_job_sum_nvcsw": 10762,
+        "whole_waited_tree_nvcsw": 12799,
+        "media_worker_nivcsw": 7,
+        "media_reaped_child_nivcsw": 6552,
+        "media_job_sum_nivcsw": 6559,
+        "whole_waited_tree_nivcsw": 6627,
+        "media_to_all_replies_s": 0.00029206700855866075,
+        "replies_to_last_join_s": 0.013864824024494737,
+        "join_to_map_return_s": 0.6100596599862911,
+        "stop_ack_skew_s": 0.00012696703197434545,
+        "join_skew_s": 0.00015979103045538068
+      },
+      {
+        "mode": "audit-hf",
+        "compared_children": 32,
+        "difference_count": 1,
+        "counter_differences": [
+          {
+            "id": "job-00025",
+            "counter": "nvcsw",
+            "wait4": 1103,
+            "children": 1102
+          }
+        ],
+        "first_media_s": 0.18539148103445768,
+        "media_span_s": 2.3364178229821846,
+        "finish_skew_s": 1.9618540270021185,
+        "last_worker_busy_s": 2.287133633159101,
+        "max_worker_busy_s": 2.287133633159101,
+        "idle_tail_worker_s": 4.542822755000088,
+        "idle_inside_worker_s": 0.08430792076978832,
+        "tail_to_map_return_s": 0.9308323810109869,
+        "media_worker_nvcsw": 64,
+        "media_reaped_child_nvcsw": 16823,
+        "media_job_sum_nvcsw": 16887,
+        "whole_waited_tree_nvcsw": 21070,
+        "media_worker_nivcsw": 0,
+        "media_reaped_child_nivcsw": 2460,
+        "media_job_sum_nivcsw": 2460,
+        "whole_waited_tree_nivcsw": 3283
+      },
+      {
+        "mode": "audit-static",
+        "compared_children": 32,
+        "difference_count": 1,
+        "counter_differences": [
+          {
+            "id": "job-00011",
+            "counter": "nvcsw",
+            "wait4": 250,
+            "children": 249
+          }
+        ],
+        "first_media_s": 0.0843923159991391,
+        "media_span_s": 2.2669391069794074,
+        "finish_skew_s": 1.9370494859758765,
+        "last_worker_busy_s": 2.261798040010035,
+        "max_worker_busy_s": 2.261798040010035,
+        "idle_tail_worker_s": 4.504744455975015,
+        "idle_inside_worker_s": 0.02384329988854006,
+        "tail_to_map_return_s": 0.3887889370089397,
+        "media_worker_nvcsw": 64,
+        "media_reaped_child_nvcsw": 16519,
+        "media_job_sum_nvcsw": 16583,
+        "whole_waited_tree_nvcsw": 19304,
+        "media_worker_nivcsw": 21,
+        "media_reaped_child_nivcsw": 2873,
+        "media_job_sum_nivcsw": 2894,
+        "whole_waited_tree_nivcsw": 3376,
+        "media_to_all_replies_s": 0.0003178500337526202,
+        "replies_to_last_join_s": 0.01281659200321883,
+        "join_to_map_return_s": 0.37565449497196823,
+        "stop_ack_skew_s": 6.727495929226279e-05,
+        "join_skew_s": 0.00021460902644321322
+      }
+    ],
+    "timed_trials": 10,
+    "conditions": 10,
+    "equal_static_partition_run_pairs": 1
+  },
+  "switch_counter_differences": 2,
+  "passed": true
+}

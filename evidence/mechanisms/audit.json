@@ -1,0 +1,91 @@
+{
+  "timed_runs": 180,
+  "main_runs": 165,
+  "holdout_runs": 15,
+  "conditions_verified": 36,
+  "sample_rows_verified": 6363,
+  "decoded_outputs_verified": 6235,
+  "cpu_lease_intervals_verified": 4360,
+  "kernel_frames_verified": 64,
+  "formal": {
+    "z3_version": "4.15.4",
+    "counterexample_queries": {
+      "source_invariant_ge": "unsat",
+      "source_invariant_le": "unsat",
+      "source_invariant_eq": "unsat",
+      "box2_rounding_width": "unsat"
+    },
+    "guards": {
+      "stable_source_field": "before",
+      "mapper_written_field": "after",
+      "unvalidated_input": "after",
+      "intermediate_exposed": "after"
+    }
+  },
+  "same_binary_disassembly": {
+    "native_library_sha256": "6e55651ce9c3afccaaeb245e3292e0e1dd9a69734cf3315b98c37665975e0447",
+    "objdump": [
+      "214a:\tc4 e2 5d 04 c2       \tvpmaddubsw %ymm2,%ymm4,%ymm0",
+      "214f:\tc4 e2 55 04 ca       \tvpmaddubsw %ymm2,%ymm5,%ymm1",
+      "215c:\tc5 fd 71 d0 02       \tvpsrlw $0x2,%ymm0,%ymm0"
+    ]
+  },
+  "smoke_reproductions": [
+    {
+      "command": "bash extended/reproduce.sh --cases W2-half --repeats 1 --pilot-repeats 1 --quick",
+      "reused_diagnosis_and_tuning": false,
+      "passed": true,
+      "cases": [
+        "W2-half"
+      ],
+      "checks": [
+        {
+          "variant": "base",
+          "rows": 96,
+          "unique_outputs": 96,
+          "frames": 4032
+        },
+        {
+          "variant": "dynamic",
+          "rows": 96,
+          "unique_outputs": 96,
+          "frames": 4032
+        }
+      ]
+    },
+    {
+      "command": "bash extended/reproduce.sh --cases W5 --continue-run --quick --repeats 1",
+      "reused_diagnosis_and_tuning": true,
+      "passed": true,
+      "cases": [
+        "W5"
+      ],
+      "checks": [
+        {
+          "variant": "base",
+          "rows": 128,
+          "unique_outputs": 128,
+          "frames": 1010
+        },
+        {
+          "variant": "filter-after",
+          "rows": 65,
+          "unique_outputs": 65,
+          "frames": 506
+        },
+        {
+          "variant": "dynamic",
+          "rows": 128,
+          "unique_outputs": 128,
+          "frames": 1010
+        },
+        {
+          "variant": "filter-before",
+          "rows": 65,
+          "unique_outputs": 65,
+          "frames": 506
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,858 @@
+{
+  "policy": "fifo",
+  "planning_start": 368732.066858707,
+  "launch_start": 368732.066881492,
+  "all_results_received": 368735.533370758,
+  "workers": [
+    {
+      "rank": 0,
+      "pid": 2102311,
+      "ready": 368732.080474667,
+      "ready_observed": 368732.109355742,
+      "no_more_work": 368735.51055835,
+      "stop_sent": 368735.53337173,
+      "stop_received": 368735.53346356,
+      "joined": 368735.548048334,
+      "usage": {
+        "worker": {
+          "nvcsw": 96,
+          "nivcsw": 5
+        },
+        "children": {
+          "nvcsw": 11179,
+          "nivcsw": 4572
+        }
+      }
+    },
+    {
+      "rank": 1,
+      "pid": 2102313,
+      "ready": 368732.090384274,
+      "ready_observed": 368732.110036765,
+      "no_more_work": 368735.528501254,
+      "stop_sent": 368735.533418346,
+      "stop_received": 368735.533481257,
+      "joined": 368735.548148473,
+      "usage": {
+        "worker": {
+          "nvcsw": 96,
+          "nivcsw": 23
+        },
+        "children": {
+          "nvcsw": 11398,
+          "nivcsw": 5419
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "pid": 2102315,
+      "ready": 368732.101062099,
+      "ready_observed": 368732.110121988,
+      "no_more_work": 368735.530208807,
+      "stop_sent": 368735.53344446,
+      "stop_received": 368735.533506184,
+      "joined": 368735.548207823,
+      "usage": {
+        "worker": {
+          "nvcsw": 96,
+          "nivcsw": 10
+        },
+        "children": {
+          "nvcsw": 11309,
+          "nivcsw": 6037
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "pid": 2102318,
+      "ready": 368732.112459395,
+      "ready_observed": 368732.112656571,
+      "no_more_work": 368735.533370003,
+      "stop_sent": 368735.533468416,
+      "stop_received": 368735.533517083,
+      "joined": 368735.548262857,
+      "usage": {
+        "worker": {
+          "nvcsw": 103,
+          "nivcsw": 2
+        },
+        "children": {
+          "nvcsw": 11775,
+          "nivcsw": 5707
+        }
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": "job-00000",
+      "rank": 0,
+      "parent_sent": 368732.109497489,
+      "worker_received": 368732.110119359,
+      "worker_replied": 368732.148934907,
+      "parent_received": 368732.149010601
+    },
+    {
+      "id": "job-00001",
+      "rank": 1,
+      "parent_sent": 368732.110076857,
+      "worker_received": 368732.110204364,
+      "worker_replied": 368732.145007389,
+      "parent_received": 368732.145132267
+    },
+    {
+      "id": "job-00002",
+      "rank": 2,
+      "parent_sent": 368732.110152989,
+      "worker_received": 368732.110273594,
+      "worker_replied": 368732.147804982,
+      "parent_received": 368732.147888672
+    },
+    {
+      "id": "job-00003",
+      "rank": 3,
+      "parent_sent": 368732.112692501,
+      "worker_received": 368732.112803686,
+      "worker_replied": 368732.149178529,
+      "parent_received": 368732.149247978
+    },
+    {
+      "id": "job-00004",
+      "rank": 1,
+      "parent_sent": 368732.145208727,
+      "worker_received": 368732.145329442,
+      "worker_replied": 368732.181902775,
+      "parent_received": 368732.182010564
+    },
+    {
+      "id": "job-00005",
+      "rank": 2,
+      "parent_sent": 368732.147939609,
+      "worker_received": 368732.148062734,
+      "worker_replied": 368732.182478856,
+      "parent_received": 368732.182546115
+    },
+    {
+      "id": "job-00006",
+      "rank": 0,
+      "parent_sent": 368732.149046859,
+      "worker_received": 368732.149136026,
+      "worker_replied": 368732.185986501,
+      "parent_received": 368732.186109407
+    },
+    {
+      "id": "job-00007",
+      "rank": 3,
+      "parent_sent": 368732.149286975,
+      "worker_received": 368732.149369132,
+      "worker_replied": 368732.184098106,
+      "parent_received": 368732.184163831
+    },
+    {
+      "id": "job-00008",
+      "rank": 1,
+      "parent_sent": 368732.182071032,
+      "worker_received": 368732.182211026,
+      "worker_replied": 368732.2404579,
+      "parent_received": 368732.240569523
+    },
+    {
+      "id": "job-00009",
+      "rank": 2,
+      "parent_sent": 368732.182577006,
+      "worker_received": 368732.18264065,
+      "worker_replied": 368732.250025078,
+      "parent_received": 368732.250087517
+    },
+    {
+      "id": "job-00010",
+      "rank": 3,
+      "parent_sent": 368732.184198337,
+      "worker_received": 368732.184265377,
+      "worker_replied": 368732.249118399,
+      "parent_received": 368732.24921863
+    },
+    {
+      "id": "job-00011",
+      "rank": 0,
+      "parent_sent": 368732.186145008,
+      "worker_received": 368732.186244253,
+      "worker_replied": 368732.244206755,
+      "parent_received": 368732.244291979
+    },
+    {
+      "id": "job-00012",
+      "rank": 1,
+      "parent_sent": 368732.240626814,
+      "worker_received": 368732.240709518,
+      "worker_replied": 368732.29978672,
+      "parent_received": 368732.300029793
+    },
+    {
+      "id": "job-00013",
+      "rank": 0,
+      "parent_sent": 368732.2443324,
+      "worker_received": 368732.24448313,
+      "worker_replied": 368732.299788144,
+      "parent_received": 368732.299904149
+    },
+    {
+      "id": "job-00014",
+      "rank": 3,
+      "parent_sent": 368732.249255875,
+      "worker_received": 368732.249333649,
+      "worker_replied": 368732.306636928,
+      "parent_received": 368732.306749099
+    },
+    {
+      "id": "job-00015",
+      "rank": 2,
+      "parent_sent": 368732.250106249,
+      "worker_received": 368732.250166607,
+      "worker_replied": 368732.317001244,
+      "parent_received": 368732.317097203
+    },
+    {
+      "id": "job-00016",
+      "rank": 0,
+      "parent_sent": 368732.299964178,
+      "worker_received": 368732.30008555,
+      "worker_replied": 368732.378534158,
+      "parent_received": 368732.378651258
+    },
+    {
+      "id": "job-00017",
+      "rank": 1,
+      "parent_sent": 368732.300057179,
+      "worker_received": 368732.300146784,
+      "worker_replied": 368732.353240474,
+      "parent_received": 368732.353401062
+    },
+    {
+      "id": "job-00018",
+      "rank": 3,
+      "parent_sent": 368732.306810881,
+      "worker_received": 368732.30692349,
+      "worker_replied": 368732.34078763,
+      "parent_received": 368732.340945152
+    },
+    {
+      "id": "job-00019",
+      "rank": 2,
+      "parent_sent": 368732.317141348,
+      "worker_received": 368732.317226791,
+      "worker_replied": 368732.359258054,
+      "parent_received": 368732.359363871
+    },
+    {
+      "id": "job-00020",
+      "rank": 3,
+      "parent_sent": 368732.34101493,
+      "worker_received": 368732.341102345,
+      "worker_replied": 368732.376308593,
+      "parent_received": 368732.37651026
+    },
+    {
+      "id": "job-00021",
+      "rank": 1,
+      "parent_sent": 368732.353467554,
+      "worker_received": 368732.354064777,
+      "worker_replied": 368732.389365451,
+      "parent_received": 368732.389495259
+    },
+    {
+      "id": "job-00022",
+      "rank": 2,
+      "parent_sent": 368732.3594216,
+      "worker_received": 368732.359530704,
+      "worker_replied": 368732.39368513,
+      "parent_received": 368732.393796534
+    },
+    {
+      "id": "job-00023",
+      "rank": 3,
+      "parent_sent": 368732.376578724,
+      "worker_received": 368732.376694619,
+      "worker_replied": 368732.412156977,
+      "parent_received": 368732.412258523
+    },
+    {
+      "id": "job-00024",
+      "rank": 0,
+      "parent_sent": 368732.378702524,
+      "worker_received": 368732.378831565,
+      "worker_replied": 368732.428316722,
+      "parent_received": 368732.428502396
+    },
+    {
+      "id": "job-00025",
+      "rank": 1,
+      "parent_sent": 368732.389572047,
+      "worker_received": 368732.389677756,
+      "worker_replied": 368732.436304634,
+      "parent_received": 368732.436504
+    },
+    {
+      "id": "job-00026",
+      "rank": 2,
+      "parent_sent": 368732.393835641,
+      "worker_received": 368732.393908158,
+      "worker_replied": 368732.443978379,
+      "parent_received": 368732.444063931
+    },
+    {
+      "id": "job-00027",
+      "rank": 3,
+      "parent_sent": 368732.412302668,
+      "worker_received": 368732.412361711,
+      "worker_replied": 368732.461794289,
+      "parent_received": 368732.461898244
+    },
+    {
+      "id": "job-00028",
+      "rank": 0,
+      "parent_sent": 368732.428547198,
+      "worker_received": 368732.428633736,
+      "worker_replied": 368732.488140891,
+      "parent_received": 368732.488255691
+    },
+    {
+      "id": "job-00029",
+      "rank": 1,
+      "parent_sent": 368732.4365614,
+      "worker_received": 368732.436688359,
+      "worker_replied": 368732.517634196,
+      "parent_received": 368732.517746257
+    },
+    {
+      "id": "job-00030",
+      "rank": 2,
+      "parent_sent": 368732.444101066,
+      "worker_received": 368732.444147183,
+      "worker_replied": 368732.540979785,
+      "parent_received": 368732.541087575
+    },
+    {
+      "id": "job-00031",
+      "rank": 3,
+      "parent_sent": 368732.46196134,
+      "worker_received": 368732.462049631,
+      "worker_replied": 368732.572058711,
+      "parent_received": 368732.572214151
+    },
+    {
+      "id": "job-00032",
+      "rank": 0,
+      "parent_sent": 368732.488291401,
+      "worker_received": 368732.488392728,
+      "worker_replied": 368732.595708827,
+      "parent_received": 368732.595825709
+    },
+    {
+      "id": "job-00033",
+      "rank": 1,
+      "parent_sent": 368732.517788212,
+      "worker_received": 368732.517864344,
+      "worker_replied": 368732.619992644,
+      "parent_received": 368732.62009879
+    },
+    {
+      "id": "job-00034",
+      "rank": 2,
+      "parent_sent": 368732.541156148,
+      "worker_received": 368732.541252874,
+      "worker_replied": 368732.64771597,
+      "parent_received": 368732.647884336
+    },
+    {
+      "id": "job-00035",
+      "rank": 3,
+      "parent_sent": 368732.572276809,
+      "worker_received": 368732.572377369,
+      "worker_replied": 368732.675359549,
+      "parent_received": 368732.675469091
+    },
+    {
+      "id": "job-00036",
+      "rank": 0,
+      "parent_sent": 368732.595891434,
+      "worker_received": 368732.596027814,
+      "worker_replied": 368732.710274635,
+      "parent_received": 368732.7104315
+    },
+    {
+      "id": "job-00037",
+      "rank": 1,
+      "parent_sent": 368732.620150166,
+      "worker_received": 368732.620223559,
+      "worker_replied": 368732.736894654,
+      "parent_received": 368732.737032677
+    },
+    {
+      "id": "job-00038",
+      "rank": 2,
+      "parent_sent": 368732.647933192,
+      "worker_received": 368732.648024112,
+      "worker_replied": 368732.74938507,
+      "parent_received": 368732.749490121
+    },
+    {
+      "id": "job-00039",
+      "rank": 3,
+      "parent_sent": 368732.675522767,
+      "worker_received": 368732.675591997,
+      "worker_replied": 368732.751920968,
+      "parent_received": 368732.751998085
+    },
+    {
+      "id": "job-00040",
+      "rank": 0,
+      "parent_sent": 368732.710498101,
+      "worker_received": 368732.710602056,
+      "worker_replied": 368732.757308571,
+      "parent_received": 368732.757403325
+    },
+    {
+      "id": "job-00041",
+      "rank": 1,
+      "parent_sent": 368732.737101689,
+      "worker_received": 368732.737200386,
+      "worker_replied": 368732.785343325,
+      "parent_received": 368732.7854808
+    },
+    {
+      "id": "job-00042",
+      "rank": 2,
+      "parent_sent": 368732.74954303,
+      "worker_received": 368732.749639098,
+      "worker_replied": 368732.797835823,
+      "parent_received": 368732.797935068
+    },
+    {
+      "id": "job-00043",
+      "rank": 3,
+      "parent_sent": 368732.752035768,
+      "worker_received": 368732.752096344,
+      "worker_replied": 368732.802344681,
+      "parent_received": 368732.802438777
+    },
+    {
+      "id": "job-00044",
+      "rank": 0,
+      "parent_sent": 368732.75745251,
+      "worker_received": 368732.757526231,
+      "worker_replied": 368732.807705228,
+      "parent_received": 368732.807791218
+    },
+    {
+      "id": "job-00045",
+      "rank": 1,
+      "parent_sent": 368732.785559123,
+      "worker_received": 368732.785673813,
+      "worker_replied": 368732.838217054,
+      "parent_received": 368732.838351791
+    },
+    {
+      "id": "job-00046",
+      "rank": 2,
+      "parent_sent": 368732.797985128,
+      "worker_received": 368732.79806356,
+      "worker_replied": 368732.859244407,
+      "parent_received": 368732.85934891
+    },
+    {
+      "id": "job-00047",
+      "rank": 3,
+      "parent_sent": 368732.802491029,
+      "worker_received": 368732.802567927,
+      "worker_replied": 368732.862530557,
+      "parent_received": 368732.86262312
+    },
+    {
+      "id": "job-00048",
+      "rank": 0,
+      "parent_sent": 368732.80783613,
+      "worker_received": 368732.807902075,
+      "worker_replied": 368732.923891381,
+      "parent_received": 368732.923986463
+    },
+    {
+      "id": "job-00049",
+      "rank": 1,
+      "parent_sent": 368732.838430114,
+      "worker_received": 368732.838548747,
+      "worker_replied": 368733.007857181,
+      "parent_received": 368733.011132596
+    },
+    {
+      "id": "job-00050",
+      "rank": 2,
+      "parent_sent": 368732.859394808,
+      "worker_received": 368732.85947313,
+      "worker_replied": 368733.042494688,
+      "parent_received": 368733.04258747
+    },
+    {
+      "id": "job-00051",
+      "rank": 3,
+      "parent_sent": 368732.862657626,
+      "worker_received": 368732.862727623,
+      "worker_replied": 368733.068285364,
+      "parent_received": 368733.068501928
+    },
+    {
+      "id": "job-00052",
+      "rank": 0,
+      "parent_sent": 368732.924026227,
+      "worker_received": 368732.92407103,
+      "worker_replied": 368733.143578067,
+      "parent_received": 368733.143666686
+    },
+    {
+      "id": "job-00053",
+      "rank": 1,
+      "parent_sent": 368733.01118419,
+      "worker_received": 368733.011302057,
+      "worker_replied": 368733.252295866,
+      "parent_received": 368733.252431151
+    },
+    {
+      "id": "job-00054",
+      "rank": 2,
+      "parent_sent": 368733.042627891,
+      "worker_received": 368733.042702708,
+      "worker_replied": 368733.262028234,
+      "parent_received": 368733.26214172
+    },
+    {
+      "id": "job-00055",
+      "rank": 3,
+      "parent_sent": 368733.068555494,
+      "worker_received": 368733.068666899,
+      "worker_replied": 368733.303300809,
+      "parent_received": 368733.30341298
+    },
+    {
+      "id": "job-00056",
+      "rank": 0,
+      "parent_sent": 368733.143706012,
+      "worker_received": 368733.143799123,
+      "worker_replied": 368733.375766124,
+      "parent_received": 368733.375863507
+    },
+    {
+      "id": "job-00057",
+      "rank": 1,
+      "parent_sent": 368733.252492275,
+      "worker_received": 368733.252658669,
+      "worker_replied": 368733.493242243,
+      "parent_received": 368733.493339845
+    },
+    {
+      "id": "job-00058",
+      "rank": 2,
+      "parent_sent": 368733.262196819,
+      "worker_received": 368733.262273389,
+      "worker_replied": 368733.482104233,
+      "parent_received": 368733.482198986
+    },
+    {
+      "id": "job-00059",
+      "rank": 3,
+      "parent_sent": 368733.303467532,
+      "worker_received": 368733.303828692,
+      "worker_replied": 368733.49213335,
+      "parent_received": 368733.492240372
+    },
+    {
+      "id": "job-00060",
+      "rank": 0,
+      "parent_sent": 368733.375905023,
+      "worker_received": 368733.375955741,
+      "worker_replied": 368733.553720487,
+      "parent_received": 368733.553830248
+    },
+    {
+      "id": "job-00061",
+      "rank": 2,
+      "parent_sent": 368733.48223634,
+      "worker_received": 368733.482312253,
+      "worker_replied": 368733.609628858,
+      "parent_received": 368733.609733909
+    },
+    {
+      "id": "job-00062",
+      "rank": 3,
+      "parent_sent": 368733.492296129,
+      "worker_received": 368733.492378395,
+      "worker_replied": 368733.598432462,
+      "parent_received": 368733.59854529
+    },
+    {
+      "id": "job-00063",
+      "rank": 1,
+      "parent_sent": 368733.493380266,
+      "worker_received": 368733.493454317,
+      "worker_replied": 368733.593962601,
+      "parent_received": 368733.594120779
+    },
+    {
+      "id": "job-00064",
+      "rank": 0,
+      "parent_sent": 368733.553872093,
+      "worker_received": 368733.553951621,
+      "worker_replied": 368733.652812393,
+      "parent_received": 368733.652930041
+    },
+    {
+      "id": "job-00065",
+      "rank": 1,
+      "parent_sent": 368733.594184095,
+      "worker_received": 368733.594318174,
+      "worker_replied": 368733.693448967,
+      "parent_received": 368733.693521265
+    },
+    {
+      "id": "job-00066",
+      "rank": 3,
+      "parent_sent": 368733.598597322,
+      "worker_received": 368733.598675207,
+      "worker_replied": 368733.692428255,
+      "parent_received": 368733.692555433
+    },
+    {
+      "id": "job-00067",
+      "rank": 2,
+      "parent_sent": 368733.60977444,
+      "worker_received": 368733.609856487,
+      "worker_replied": 368733.706657212,
+      "parent_received": 368733.706774313
+    },
+    {
+      "id": "job-00068",
+      "rank": 0,
+      "parent_sent": 368733.652974187,
+      "worker_received": 368733.653062806,
+      "worker_replied": 368733.748835919,
+      "parent_received": 368733.748953238
+    },
+    {
+      "id": "job-00069",
+      "rank": 3,
+      "parent_sent": 368733.692628388,
+      "worker_received": 368733.692752719,
+      "worker_replied": 368733.797412754,
+      "parent_received": 368733.79751419
+    },
+    {
+      "id": "job-00070",
+      "rank": 1,
+      "parent_sent": 368733.693554456,
+      "worker_received": 368733.693613609,
+      "worker_replied": 368733.798079098,
+      "parent_received": 368733.798182177
+    },
+    {
+      "id": "job-00071",
+      "rank": 2,
+      "parent_sent": 368733.706862165,
+      "worker_received": 368733.706958343,
+      "worker_replied": 368733.809878413,
+      "parent_received": 368733.809980835
+    },
+    {
+      "id": "job-00072",
+      "rank": 0,
+      "parent_sent": 368733.749011843,
+      "worker_received": 368733.749064314,
+      "worker_replied": 368734.142871832,
+      "parent_received": 368734.142973158
+    },
+    {
+      "id": "job-00073",
+      "rank": 3,
+      "parent_sent": 368733.797553515,
+      "worker_received": 368733.797624498,
+      "worker_replied": 368734.19254584,
+      "parent_received": 368734.192662283
+    },
+    {
+      "id": "job-00074",
+      "rank": 1,
+      "parent_sent": 368733.798216573,
+      "worker_received": 368733.798295114,
+      "worker_replied": 368734.225011129,
+      "parent_received": 368734.225103254
+    },
+    {
+      "id": "job-00075",
+      "rank": 2,
+      "parent_sent": 368733.810030786,
+      "worker_received": 368733.810106589,
+      "worker_replied": 368734.278965599,
+      "parent_received": 368734.279091682
+    },
+    {
+      "id": "job-00076",
+      "rank": 0,
+      "parent_sent": 368734.143010841,
+      "worker_received": 368734.143143496,
+      "worker_replied": 368734.561672671,
+      "parent_received": 368734.561829535
+    },
+    {
+      "id": "job-00077",
+      "rank": 3,
+      "parent_sent": 368734.192716287,
+      "worker_received": 368734.192800853,
+      "worker_replied": 368734.580936616,
+      "parent_received": 368734.581099395
+    },
+    {
+      "id": "job-00078",
+      "rank": 1,
+      "parent_sent": 368734.22514488,
+      "worker_received": 368734.225193954,
+      "worker_replied": 368734.594459356,
+      "parent_received": 368734.594579962
+    },
+    {
+      "id": "job-00079",
+      "rank": 2,
+      "parent_sent": 368734.279140428,
+      "worker_received": 368734.279213931,
+      "worker_replied": 368734.617707782,
+      "parent_received": 368734.617820829
+    },
+    {
+      "id": "job-00080",
+      "rank": 0,
+      "parent_sent": 368734.561904242,
+      "worker_received": 368734.562009512,
+      "worker_replied": 368734.872456121,
+      "parent_received": 368734.87255449
+    },
+    {
+      "id": "job-00081",
+      "rank": 3,
+      "parent_sent": 368734.581187686,
+      "worker_received": 368734.581330529,
+      "worker_replied": 368734.878798712,
+      "parent_received": 368734.878942541
+    },
+    {
+      "id": "job-00082",
+      "rank": 1,
+      "parent_sent": 368734.594646673,
+      "worker_received": 368734.594740222,
+      "worker_replied": 368734.863774371,
+      "parent_received": 368734.863850502
+    },
+    {
+      "id": "job-00083",
+      "rank": 2,
+      "parent_sent": 368734.617883597,
+      "worker_received": 368734.617972764,
+      "worker_replied": 368734.862839649,
+      "parent_received": 368734.86297088
+    },
+    {
+      "id": "job-00084",
+      "rank": 2,
+      "parent_sent": 368734.863046026,
+      "worker_received": 368734.863170904,
+      "worker_replied": 368735.068425871,
+      "parent_received": 368735.068519858
+    },
+    {
+      "id": "job-00085",
+      "rank": 1,
+      "parent_sent": 368734.86389421,
+      "worker_received": 368734.863959716,
+      "worker_replied": 368735.062699673,
+      "parent_received": 368735.062802971
+    },
+    {
+      "id": "job-00086",
+      "rank": 0,
+      "parent_sent": 368734.872604551,
+      "worker_received": 368734.872682216,
+      "worker_replied": 368735.067209078,
+      "parent_received": 368735.067295726
+    },
+    {
+      "id": "job-00087",
+      "rank": 3,
+      "parent_sent": 368734.878987891,
+      "worker_received": 368734.879074758,
+      "worker_replied": 368735.074805596,
+      "parent_received": 368735.074919849
+    },
+    {
+      "id": "job-00088",
+      "rank": 1,
+      "parent_sent": 368735.062855879,
+      "worker_received": 368735.06292752,
+      "worker_replied": 368735.280227527,
+      "parent_received": 368735.280359931
+    },
+    {
+      "id": "job-00089",
+      "rank": 0,
+      "parent_sent": 368735.067342281,
+      "worker_received": 368735.067427615,
+      "worker_replied": 368735.278078625,
+      "parent_received": 368735.278181787
+    },
+    {
+      "id": "job-00090",
+      "rank": 2,
+      "parent_sent": 368735.068552392,
+      "worker_received": 368735.068628085,
+      "worker_replied": 368735.284691941,
+      "parent_received": 368735.284727335
+    },
+    {
+      "id": "job-00091",
+      "rank": 3,
+      "parent_sent": 368735.074975058,
+      "worker_received": 368735.07506313,
+      "worker_replied": 368735.284524897,
+      "parent_received": 368735.284621044
+    },
+    {
+      "id": "job-00092",
+      "rank": 0,
+      "parent_sent": 368735.278231964,
+      "worker_received": 368735.278302861,
+      "worker_replied": 368735.51038548,
+      "parent_received": 368735.510514863
+    },
+    {
+      "id": "job-00093",
+      "rank": 1,
+      "parent_sent": 368735.28040385,
+      "worker_received": 368735.280478847,
+      "worker_replied": 368735.528291479,
+      "parent_received": 368735.528448378
+    },
+    {
+      "id": "job-00094",
+      "rank": 3,
+      "parent_sent": 368735.284660215,
+      "worker_received": 368735.284726795,
+      "worker_replied": 368735.533270511,
+      "parent_received": 368735.533339033
+    },
+    {
+      "id": "job-00095",
+      "rank": 2,
+      "parent_sent": 368735.284752909,
+      "worker_received": 368735.284803303,
+      "worker_replied": 368735.530083956,
+      "parent_received": 368735.530160895
+    }
+  ]
+}
